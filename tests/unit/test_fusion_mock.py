@@ -81,7 +81,8 @@ def test_maps_fields_and_filters_by_exact_org_and_case_insensitive_query(
     assert [item.item_id for item in result.items] == [1, 3]
     assert result.items[0].item_number == "CRN-000001"
     assert result.items[0].item_description == "Stainless steel bracket"
-    assert result.items[0].item_status_value == "Inactive"
+    assert result.items[0].status == "Inactive"
+    assert result.items[0].uom == "Each"
     assert str(result.items[0].unit_cost) == "12.34"
     assert result.items[0].currency_code == "USD"
     assert result.items[0].last_update_date.isoformat() == "2025-01-02T03:04:05+00:00"
