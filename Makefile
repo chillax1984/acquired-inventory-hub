@@ -1,4 +1,4 @@
-.PHONY: check lint format typecheck test fix
+.PHONY: check lint format typecheck test fix run
 
 check: lint typecheck test   ## run everything CI runs
 
@@ -15,3 +15,6 @@ test:
 fix:                         ## auto-fix lint + formatting
 	uv run ruff check . --fix
 	uv run ruff format .
+
+run:     ## start the API locally with auto-reload
+	uv run uvicorn src.main:create_app --factory --reload

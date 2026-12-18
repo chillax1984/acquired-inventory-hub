@@ -14,8 +14,8 @@ class Item(BaseModel):
     item_number: str
     item_description: str
     organization_code: str
-    item_status_value: str
-    primary_uom_value: str
+    status: str
+    uom: str
     item_category: str
     unit_cost: Decimal
     currency_code: str

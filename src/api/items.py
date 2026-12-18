@@ -4,7 +4,7 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, Query
 
-from src.adapters.fusion_mock import get_item_source
+from src.api.dependencies import get_item_source
 from src.domain.items import Item, ItemSource, Page
 
 router = APIRouter()

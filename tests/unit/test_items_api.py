@@ -2,7 +2,7 @@
 
 from fastapi.testclient import TestClient
 
-from src.adapters.fusion_mock import get_item_source
+from src.api.dependencies import get_item_source
 from src.domain.items import Item, Page
 from src.main import create_app
 
@@ -17,8 +17,8 @@ class FakeItemSource:
                 item_number=f"CRN-{item_id:06d}",
                 item_description=f"Test part {item_id}",
                 organization_code="CRN-DAL" if item_id < 3 else "CRN-ATL",
-                item_status_value="Active",
-                primary_uom_value="Each",
+                status="Active",
+                uom="Each",
                 item_category="Test Parts",
                 unit_cost="1.25",
                 currency_code="USD",
@@ -77,8 +77,8 @@ def test_items_filters_and_returns_paged_results() -> None:
                 "item_number": "CRN-000002",
                 "item_description": "Test part 2",
                 "organization_code": "CRN-DAL",
-                "item_status_value": "Active",
-                "primary_uom_value": "Each",
+                "status": "Active",
+                "uom": "Each",
                 "item_category": "Test Parts",
                 "unit_cost": "1.25",
                 "currency_code": "USD",
