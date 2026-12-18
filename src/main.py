@@ -2,18 +2,21 @@
 
 from fastapi import FastAPI
 
-from src.config import get_settings
-
-settings = get_settings()
-
-app = FastAPI(
-    title="Acquired Inventory Hub",
-    version=settings.app_version,
-)
+from src.api.health import router as health_router
+from src.config import Settings, get_settings
 
 
-@app.get("/v1/health")
-def health() -> dict[str, str]:
-    """Return API health and configured application version."""
+def create_app(settings: Settings | None = None) -> FastAPI:
+    """Create the FastAPI application with the supplied or default settings."""
 
-    return {"status": "ok", "version": settings.app_version}
+    app_settings = settings or get_settings()
+    app = FastAPI(
+        title="Acquired Inventory Hub",
+        version=app_settings.app_version,
+    )
+    app.dependency_overrides[get_settings] = lambda: app_settings
+    app.include_router(health_router)
+    return app
+
+
+app = create_app()
