@@ -3,7 +3,17 @@
 import json
 from pathlib import Path
 
-from src.adapters.fusion_mock import FusionMockItemSource
+from src.adapters.fusion_mock import FusionMockItemSource, get_item_source
+
+
+def test_get_item_source_loads_real_seed() -> None:
+    get_item_source.cache_clear()  # lru_cache: start fresh
+    source = get_item_source()
+
+    assert isinstance(source, FusionMockItemSource)
+    assert source is get_item_source()  # cached: same instance
+    page = source.search(org=None, q=None, limit=1, offset=0)
+    assert page.total == 300
 
 
 def write_seed(path: Path) -> None:
