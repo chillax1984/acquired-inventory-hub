@@ -1,4 +1,7 @@
 # acquired-inventory-hub
+
+[![CI](https://github.com/chillax1984/acquired-inventory-hub/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/chillax1984/acquired-inventory-hub/actions/workflows/ci.yml)
+
 Catapult practice app for inventory API on Azure.
 
 ## Purpose

@@ -34,6 +34,7 @@
 - Keep test module names unique across test directories to avoid pytest import collisions.
 - Tests that call external services must be opt-in, marked (for example, `live`), and skipped by default; routine tests must use mocks or fixtures.
 - When a change specifies a coverage threshold, verify both line and branch coverage with `make check`.
+- Validate GitHub Actions workflow changes with `actionlint`.
 
 ## Ways of working
 - Never commit to `main`. Branch names: `feat/`, `fix/`, `chore/`, `docs/` + short kebab-case.
