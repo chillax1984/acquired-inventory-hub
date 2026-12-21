@@ -28,7 +28,7 @@ image-build:                 ## build the application container image
 
 image-run: image-build       ## build and run the container, printing its API docs URL
 	@echo "API docs: http://localhost:$(PORT)/docs"
-	$(CONTAINER) run --rm -p $(PORT):8000 $(IMAGE):$(TAG)
+	$(CONTAINER) run --rm -it --init -p $(PORT):8000 $(IMAGE):$(TAG)
 
 image-shell:                 ## open a shell inside the application container
 	$(CONTAINER) run --rm -it --entrypoint sh $(IMAGE):$(TAG)
