@@ -95,6 +95,24 @@ def test_valuation_invalid_currency_returns_problem_422() -> None:
     assert response.json()["status"] == 422
 
 
+def test_valuation_missing_parameters_returns_problem_with_field_errors() -> None:
+    """Missing required query parameters appear in an RFC 7807 errors array."""
+
+    with create_client(FailingFxSource()) as client:
+        response = client.get("/v1/valuation")
+
+    assert response.status_code == 422
+    assert response.headers["content-type"] == "application/problem+json"
+    assert response.json()["title"] == "Request validation failed"
+    assert {error["field"] for error in response.json()["errors"]} == {
+        "query.org",
+        "query.currency",
+    }
+    assert all(
+        "message" in error and "type" in error for error in response.json()["errors"]
+    )
+
+
 def test_valuation_fx_failure_returns_problem_503() -> None:
     """An unavailable FX source is returned as an RFC 7807 response."""
 
@@ -119,6 +137,20 @@ def test_valuation_same_currency_returns_value_without_fx_request() -> None:
     assert response.json()["unmatched_onhand_rows"] == 0
     assert response.json()["lines"][0]["provider"] == "identity"
     assert response.json()["lines"][0]["as_of"] == date.today().isoformat()
+
+
+def test_openapi_documents_problem_responses_and_decimal_strings() -> None:
+    """The API description and problem media types are present in OpenAPI."""
+
+    with create_client(FailingFxSource()) as client:
+        openapi = client.get("/openapi.json").json()
+
+    assert "decimal strings" in openapi["info"]["description"]
+    item_422 = openapi["paths"]["/v1/items"]["get"]["responses"]["422"]
+    valuation_responses = openapi["paths"]["/v1/valuation"]["get"]["responses"]
+    assert "application/problem+json" in item_422["content"]
+    assert "application/problem+json" in valuation_responses["422"]["content"]
+    assert "application/problem+json" in valuation_responses["503"]["content"]
 
 
 @respx.mock

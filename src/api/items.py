@@ -5,12 +5,19 @@ from typing import Annotated
 from fastapi import APIRouter, Depends, Query
 
 from src.api.dependencies import get_item_source
+from src.api.problems import problem_response
 from src.domain.items import Item, ItemSource, Page
 
 router = APIRouter()
 
 
-@router.get("/v1/items", response_model=Page[Item])
+@router.get(
+    "/v1/items",
+    response_model=Page[Item],
+    responses={
+        422: problem_response("Invalid query parameters."),
+    },
+)
 def search_items(
     source: Annotated[ItemSource, Depends(get_item_source)],
     org: Annotated[str | None, Query()] = None,
