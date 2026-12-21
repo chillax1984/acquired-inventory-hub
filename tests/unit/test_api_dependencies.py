@@ -34,4 +34,3 @@ def test_get_fx_rate_source_returns_lifespan_source() -> None:
     request = Request({"type": "http", "app": app})
 
     assert get_fx_rate_source(request) is source
-    assert 1 == 2
