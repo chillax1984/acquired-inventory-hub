@@ -35,6 +35,7 @@ class Valuation(BaseModel):
     currency: CurrencyCode
     total: Decimal
     item_count: int
+    unmatched_onhand_rows: int
     lines: list[ValuationLine]
 
 
@@ -55,6 +56,7 @@ async def value_inventory(
     items: ItemSource,
     onhand: OnhandSource,
     fx: FxRateSource,
+    valuation_date: date,
 ) -> Valuation:
     """Value on-hand inventory, converting each source currency once."""
 
@@ -65,11 +67,13 @@ async def value_inventory(
     }
     source_values: dict[str, Decimal] = {}
     valued_items: set[tuple[str, str]] = set()
+    unmatched_onhand_rows = 0
 
     for balance in onhand.list_for_org(org):
         key = (balance.item_number, balance.organization_code)
         item = item_by_key.get(key)
         if item is None:
+            unmatched_onhand_rows += 1
             continue
 
         source_currency = normalize_currency_code(item.currency_code)
@@ -83,7 +87,7 @@ async def value_inventory(
     for source_currency, source_value in sorted(source_values.items()):
         if source_currency == target:
             rate = Decimal("1")
-            as_of = date.today()
+            as_of = valuation_date
             provider = "identity"
         else:
             fx_rate = await fx.get_rate(source_currency, target)
@@ -117,5 +121,6 @@ async def value_inventory(
         currency=target,
         total=total,
         item_count=len(valued_items),
+        unmatched_onhand_rows=unmatched_onhand_rows,
         lines=lines,
     )

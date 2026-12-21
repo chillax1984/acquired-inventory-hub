@@ -116,6 +116,7 @@ def test_valuation_same_currency_returns_value_without_fx_request() -> None:
     assert response.status_code == 200
     assert response.json()["total"] == "5.00"
     assert response.json()["currency"] == "USD"
+    assert response.json()["unmatched_onhand_rows"] == 0
     assert response.json()["lines"][0]["provider"] == "identity"
     assert response.json()["lines"][0]["as_of"] == date.today().isoformat()
 

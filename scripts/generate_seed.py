@@ -89,6 +89,29 @@ def generate_onhand(item_data: dict[str, object]) -> dict[str, object]:
                 }
             )
 
+    balances.extend(
+        [
+            {
+                "ItemNumber": "CRN-999990",
+                "OrganizationCode": "CRN-DAL",
+                "SubinventoryCode": "BULK",
+                "PrimaryOnhandQuantity": "12.50",
+            },
+            {
+                "ItemNumber": "CRN-999991",
+                "OrganizationCode": "CRN-DAL",
+                "SubinventoryCode": "PICKING",
+                "PrimaryOnhandQuantity": "4.00",
+            },
+            {
+                "ItemNumber": "CRN-999992",
+                "OrganizationCode": "CRN-DAL",
+                "SubinventoryCode": "STORES",
+                "PrimaryOnhandQuantity": "0.75",
+            },
+        ]
+    )
+
     return {
         "items": balances,
         "count": len(balances),

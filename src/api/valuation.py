@@ -1,5 +1,6 @@
 """Inventory valuation API routes."""
 
+from datetime import date
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, Query
@@ -33,4 +34,5 @@ async def valuation(
         items=items,
         onhand=onhand,
         fx=fx,
+        valuation_date=date.today(),
     )

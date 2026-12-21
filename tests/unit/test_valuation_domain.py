@@ -5,10 +5,14 @@ from decimal import Decimal
 
 import pytest
 
+from src.adapters.fusion_mock import FusionMockItemSource
+from src.adapters.fusion_mock_onhand import FusionMockOnhandSource
 from src.domain.fx import FxRate, InvalidCurrencyError
 from src.domain.items import Item, Page
 from src.domain.onhand import OnhandBalance
 from src.domain.valuation import value_inventory
+
+VALUATION_DATE = date(2026, 12, 21)
 
 
 class FakeItemSource:
@@ -119,12 +123,14 @@ async def test_values_items_and_converts_each_currency_subtotal_once() -> None:
         item_source,
         onhand_source,
         fx_source,
+        VALUATION_DATE,
     )
 
     assert result.org == "ORG"
     assert result.currency == "USD"
     assert result.total == Decimal("12.00")
     assert result.item_count == 2
+    assert result.unmatched_onhand_rows == 2
     assert fx_source.calls == [("CAD", "USD")]
     cad_line = result.lines[0]
     usd_line = result.lines[1]
@@ -137,6 +143,7 @@ async def test_values_items_and_converts_each_currency_subtotal_once() -> None:
     assert usd_line.source_value == Decimal("7.50")
     assert usd_line.rate == Decimal("1")
     assert usd_line.target_value == Decimal("7.50")
+    assert usd_line.as_of == VALUATION_DATE
     assert usd_line.provider == "identity"
 
 
@@ -154,6 +161,7 @@ async def test_same_currency_valuation_makes_no_fx_calls() -> None:
         item_source,
         onhand_source,
         fx_source,
+        VALUATION_DATE,
     )
 
     assert result.total == Decimal("2.50")
@@ -176,6 +184,7 @@ async def test_rounds_only_final_totals_with_half_even() -> None:
         item_source,
         onhand_source,
         fx_source,
+        VALUATION_DATE,
     )
 
     assert result.lines[0].source_value == Decimal("1.00")
@@ -199,6 +208,7 @@ async def test_valuation_pages_through_all_items() -> None:
         item_source,
         onhand_source,
         FakeFxSource(),
+        VALUATION_DATE,
     )
 
     assert result.item_count == 101
@@ -216,6 +226,7 @@ async def test_empty_organization_has_zero_total_and_no_lines() -> None:
         FakeItemSource([]),
         FakeOnhandSource([]),
         FakeFxSource(),
+        VALUATION_DATE,
     )
 
     assert result.total == Decimal("0.00")
@@ -236,6 +247,23 @@ async def test_invalid_target_currency_fails_before_sources_are_read() -> None:
             item_source,
             FakeOnhandSource([]),
             FakeFxSource(),
+            VALUATION_DATE,
         )
 
     assert item_source.offsets == []
+
+
+@pytest.mark.asyncio
+async def test_generated_seed_orphans_are_reported_for_the_organization() -> None:
+    """Deliberate on-hand seed orphans appear in the unmatched-row count."""
+
+    result = await value_inventory(
+        "CRN-DAL",
+        "USD",
+        FusionMockItemSource(),
+        FusionMockOnhandSource(),
+        FakeFxSource(),
+        VALUATION_DATE,
+    )
+
+    assert result.unmatched_onhand_rows == 3
