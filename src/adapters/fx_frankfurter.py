@@ -7,7 +7,7 @@ from typing import TypedDict, cast
 
 import httpx
 from cachetools import TTLCache
-from pydantic import TypeAdapter, ValidationError
+from pydantic import ValidationError
 from tenacity import (
     retry,
     retry_if_exception_type,
@@ -16,12 +16,16 @@ from tenacity import (
 )
 
 from src.config import Settings, get_settings
-from src.domain.fx import CurrencyCode, FxRate, FxUnavailableError
+from src.domain.fx import (
+    FxRate,
+    FxUnavailableError,
+    InvalidCurrencyError,
+    normalize_currency_code,
+)
 
 _CACHE_TTL_SECONDS = 60 * 60
 _MAX_CACHE_ENTRIES = 1024
 _REQUEST_TIMEOUT = httpx.Timeout(connect=2.0, read=5.0, write=5.0, pool=2.0)
-_CURRENCY_CODE_ADAPTER = TypeAdapter(CurrencyCode)
 
 
 class FrankfurterRatePayload(TypedDict):
@@ -43,11 +47,16 @@ class _RetryableResponseError(Exception):
 class FrankfurterFxSource:
     """Foreign-exchange source backed by the Frankfurter API."""
 
-    def __init__(self, settings: Settings | None = None) -> None:
+    def __init__(
+        self,
+        settings: Settings | None = None,
+        client: httpx.AsyncClient | None = None,
+    ) -> None:
         """Initialize the source from application settings."""
 
         app_settings = settings if settings is not None else get_settings()
         self._base_url = app_settings.fx_base_url.rstrip("/")
+        self._client = client
         self._cache: TTLCache[tuple[str, str], FxRate] = TTLCache(
             maxsize=_MAX_CACHE_ENTRIES,
             ttl=_CACHE_TTL_SECONDS,
@@ -56,17 +65,8 @@ class FrankfurterFxSource:
     async def get_rate(self, base: str, quote: str) -> FxRate:
         """Return a cached rate or fetch and cache it from Frankfurter."""
 
-        try:
-            normalized_base = _CURRENCY_CODE_ADAPTER.validate_python(
-                base.strip().upper()
-            )
-            normalized_quote = _CURRENCY_CODE_ADAPTER.validate_python(
-                quote.strip().upper()
-            )
-        except ValidationError as exc:
-            raise FxUnavailableError(
-                f"Invalid currency code for rate {base!r}/{quote!r}"
-            ) from exc
+        normalized_base = normalize_currency_code(base)
+        normalized_quote = normalize_currency_code(quote)
 
         key = (normalized_base, normalized_quote)
         if key in self._cache:
@@ -89,14 +89,18 @@ class FrankfurterFxSource:
             raise FxUnavailableError(
                 f"Frankfurter is unavailable for {key[0]}/{key[1]}: {exc}"
             ) from exc
-        except (httpx.HTTPError, httpx.InvalidURL) as exc:
-            status = (
-                f"HTTP {exc.response.status_code}"
-                if isinstance(exc, httpx.HTTPStatusError)
-                else str(exc)
-            )
+        except httpx.HTTPStatusError as exc:
+            if exc.response.status_code == 422:
+                raise InvalidCurrencyError(
+                    f"Frankfurter rejected currency code for {key[0]}/{key[1]}"
+                ) from exc
             raise FxUnavailableError(
-                f"Frankfurter request failed for {key[0]}/{key[1]}: {status}"
+                f"Frankfurter request failed for {key[0]}/{key[1]}: "
+                f"HTTP {exc.response.status_code}"
+            ) from exc
+        except (httpx.HTTPError, httpx.InvalidURL) as exc:
+            raise FxUnavailableError(
+                f"Frankfurter request failed for {key[0]}/{key[1]}: {exc}"
             ) from exc
         except (KeyError, TypeError, ValueError, ValidationError) as exc:
             raise FxUnavailableError(
@@ -117,8 +121,12 @@ class FrankfurterFxSource:
     async def _request_rate(self, base: str, quote: str) -> httpx.Response:
         """Fetch one rate, retrying only transient failures."""
 
-        async with httpx.AsyncClient(timeout=_REQUEST_TIMEOUT) as client:
-            response = await client.get(f"{self._base_url}/v2/rate/{base}/{quote}")
+        url = f"{self._base_url}/v2/rate/{base}/{quote}"
+        if self._client is not None:
+            response = await self._client.get(url, timeout=_REQUEST_TIMEOUT)
+        else:
+            async with httpx.AsyncClient(timeout=_REQUEST_TIMEOUT) as client:
+                response = await client.get(url)
         if response.status_code == 429 or 500 <= response.status_code < 600:
             raise _RetryableResponseError(response.status_code)
         response.raise_for_status()

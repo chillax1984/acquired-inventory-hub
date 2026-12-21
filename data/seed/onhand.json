@@ -1,0 +1,3519 @@
+{
+  "items": [
+    {
+      "ItemNumber": "CRN-000001",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "912.55"
+    },
+    {
+      "ItemNumber": "CRN-000002",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "484.80"
+    },
+    {
+      "ItemNumber": "CRN-000003",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "784.86"
+    },
+    {
+      "ItemNumber": "CRN-000003",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "653.09"
+    },
+    {
+      "ItemNumber": "CRN-000003",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "798.21"
+    },
+    {
+      "ItemNumber": "CRN-000004",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "566.74"
+    },
+    {
+      "ItemNumber": "CRN-000005",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "230.93"
+    },
+    {
+      "ItemNumber": "CRN-000005",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "75.65"
+    },
+    {
+      "ItemNumber": "CRN-000005",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "140.64"
+    },
+    {
+      "ItemNumber": "CRN-000006",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "201.15"
+    },
+    {
+      "ItemNumber": "CRN-000007",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "671.65"
+    },
+    {
+      "ItemNumber": "CRN-000008",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "782.78"
+    },
+    {
+      "ItemNumber": "CRN-000008",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "664.11"
+    },
+    {
+      "ItemNumber": "CRN-000009",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "494.04"
+    },
+    {
+      "ItemNumber": "CRN-000009",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "83.27"
+    },
+    {
+      "ItemNumber": "CRN-000010",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "80.23"
+    },
+    {
+      "ItemNumber": "CRN-000011",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "217.22"
+    },
+    {
+      "ItemNumber": "CRN-000012",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "684.52"
+    },
+    {
+      "ItemNumber": "CRN-000012",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "817.26"
+    },
+    {
+      "ItemNumber": "CRN-000013",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "857.19"
+    },
+    {
+      "ItemNumber": "CRN-000014",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "816.24"
+    },
+    {
+      "ItemNumber": "CRN-000014",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "599.55"
+    },
+    {
+      "ItemNumber": "CRN-000014",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "848.22"
+    },
+    {
+      "ItemNumber": "CRN-000015",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "218.65"
+    },
+    {
+      "ItemNumber": "CRN-000015",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "165.59"
+    },
+    {
+      "ItemNumber": "CRN-000015",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "105.05"
+    },
+    {
+      "ItemNumber": "CRN-000016",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "482.41"
+    },
+    {
+      "ItemNumber": "CRN-000016",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "954.58"
+    },
+    {
+      "ItemNumber": "CRN-000017",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "792.30"
+    },
+    {
+      "ItemNumber": "CRN-000018",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "868.55"
+    },
+    {
+      "ItemNumber": "CRN-000019",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "648.71"
+    },
+    {
+      "ItemNumber": "CRN-000020",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "620.05"
+    },
+    {
+      "ItemNumber": "CRN-000020",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "543.84"
+    },
+    {
+      "ItemNumber": "CRN-000020",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "788.87"
+    },
+    {
+      "ItemNumber": "CRN-000021",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "166.66"
+    },
+    {
+      "ItemNumber": "CRN-000022",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "142.79"
+    },
+    {
+      "ItemNumber": "CRN-000022",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "904.48"
+    },
+    {
+      "ItemNumber": "CRN-000022",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "701.48"
+    },
+    {
+      "ItemNumber": "CRN-000023",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "192.10"
+    },
+    {
+      "ItemNumber": "CRN-000023",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "3.30"
+    },
+    {
+      "ItemNumber": "CRN-000024",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "165.19"
+    },
+    {
+      "ItemNumber": "CRN-000025",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "940.15"
+    },
+    {
+      "ItemNumber": "CRN-000025",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "697.75"
+    },
+    {
+      "ItemNumber": "CRN-000025",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "652.88"
+    },
+    {
+      "ItemNumber": "CRN-000026",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "445.65"
+    },
+    {
+      "ItemNumber": "CRN-000026",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "505.40"
+    },
+    {
+      "ItemNumber": "CRN-000027",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "43.78"
+    },
+    {
+      "ItemNumber": "CRN-000028",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "270.13"
+    },
+    {
+      "ItemNumber": "CRN-000029",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "341.20"
+    },
+    {
+      "ItemNumber": "CRN-000029",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "778.89"
+    },
+    {
+      "ItemNumber": "CRN-000029",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "768.50"
+    },
+    {
+      "ItemNumber": "CRN-000030",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "454.81"
+    },
+    {
+      "ItemNumber": "CRN-000030",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "67.94"
+    },
+    {
+      "ItemNumber": "CRN-000031",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "233.08"
+    },
+    {
+      "ItemNumber": "CRN-000032",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "966.86"
+    },
+    {
+      "ItemNumber": "CRN-000033",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "305.95"
+    },
+    {
+      "ItemNumber": "CRN-000034",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "246.13"
+    },
+    {
+      "ItemNumber": "CRN-000034",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "283.80"
+    },
+    {
+      "ItemNumber": "CRN-000035",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "79.55"
+    },
+    {
+      "ItemNumber": "CRN-000035",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "600.72"
+    },
+    {
+      "ItemNumber": "CRN-000036",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "31.12"
+    },
+    {
+      "ItemNumber": "CRN-000036",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "715.40"
+    },
+    {
+      "ItemNumber": "CRN-000036",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "803.79"
+    },
+    {
+      "ItemNumber": "CRN-000037",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "345.36"
+    },
+    {
+      "ItemNumber": "CRN-000037",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "287.85"
+    },
+    {
+      "ItemNumber": "CRN-000037",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "170.31"
+    },
+    {
+      "ItemNumber": "CRN-000038",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "326.62"
+    },
+    {
+      "ItemNumber": "CRN-000038",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "8.01"
+    },
+    {
+      "ItemNumber": "CRN-000039",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "287.74"
+    },
+    {
+      "ItemNumber": "CRN-000040",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "815.85"
+    },
+    {
+      "ItemNumber": "CRN-000041",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "557.18"
+    },
+    {
+      "ItemNumber": "CRN-000041",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "138.28"
+    },
+    {
+      "ItemNumber": "CRN-000042",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "493.00"
+    },
+    {
+      "ItemNumber": "CRN-000043",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "409.74"
+    },
+    {
+      "ItemNumber": "CRN-000044",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "709.00"
+    },
+    {
+      "ItemNumber": "CRN-000044",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "754.51"
+    },
+    {
+      "ItemNumber": "CRN-000045",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "317.90"
+    },
+    {
+      "ItemNumber": "CRN-000046",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "57.47"
+    },
+    {
+      "ItemNumber": "CRN-000047",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "627.67"
+    },
+    {
+      "ItemNumber": "CRN-000048",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "921.87"
+    },
+    {
+      "ItemNumber": "CRN-000048",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "445.18"
+    },
+    {
+      "ItemNumber": "CRN-000048",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "186.40"
+    },
+    {
+      "ItemNumber": "CRN-000049",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "956.31"
+    },
+    {
+      "ItemNumber": "CRN-000049",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "271.97"
+    },
+    {
+      "ItemNumber": "CRN-000050",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "374.95"
+    },
+    {
+      "ItemNumber": "CRN-000050",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "746.44"
+    },
+    {
+      "ItemNumber": "CRN-000051",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "582.03"
+    },
+    {
+      "ItemNumber": "CRN-000051",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "403.72"
+    },
+    {
+      "ItemNumber": "CRN-000051",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "985.95"
+    },
+    {
+      "ItemNumber": "CRN-000052",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "948.70"
+    },
+    {
+      "ItemNumber": "CRN-000052",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "568.37"
+    },
+    {
+      "ItemNumber": "CRN-000052",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "679.00"
+    },
+    {
+      "ItemNumber": "CRN-000053",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "794.78"
+    },
+    {
+      "ItemNumber": "CRN-000053",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "977.24"
+    },
+    {
+      "ItemNumber": "CRN-000053",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "32.53"
+    },
+    {
+      "ItemNumber": "CRN-000054",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "246.39"
+    },
+    {
+      "ItemNumber": "CRN-000054",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "258.79"
+    },
+    {
+      "ItemNumber": "CRN-000054",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "800.44"
+    },
+    {
+      "ItemNumber": "CRN-000055",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "222.65"
+    },
+    {
+      "ItemNumber": "CRN-000055",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "637.04"
+    },
+    {
+      "ItemNumber": "CRN-000055",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "605.63"
+    },
+    {
+      "ItemNumber": "CRN-000056",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "448.02"
+    },
+    {
+      "ItemNumber": "CRN-000056",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "600.86"
+    },
+    {
+      "ItemNumber": "CRN-000057",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "653.65"
+    },
+    {
+      "ItemNumber": "CRN-000057",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "182.64"
+    },
+    {
+      "ItemNumber": "CRN-000058",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "469.46"
+    },
+    {
+      "ItemNumber": "CRN-000059",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "508.10"
+    },
+    {
+      "ItemNumber": "CRN-000059",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "915.21"
+    },
+    {
+      "ItemNumber": "CRN-000060",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "276.23"
+    },
+    {
+      "ItemNumber": "CRN-000060",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "310.15"
+    },
+    {
+      "ItemNumber": "CRN-000061",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "395.01"
+    },
+    {
+      "ItemNumber": "CRN-000061",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "569.54"
+    },
+    {
+      "ItemNumber": "CRN-000062",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "384.88"
+    },
+    {
+      "ItemNumber": "CRN-000063",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "397.05"
+    },
+    {
+      "ItemNumber": "CRN-000063",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "171.50"
+    },
+    {
+      "ItemNumber": "CRN-000063",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "204.48"
+    },
+    {
+      "ItemNumber": "CRN-000064",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "234.05"
+    },
+    {
+      "ItemNumber": "CRN-000065",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "655.11"
+    },
+    {
+      "ItemNumber": "CRN-000065",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "509.13"
+    },
+    {
+      "ItemNumber": "CRN-000065",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "695.75"
+    },
+    {
+      "ItemNumber": "CRN-000066",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "138.91"
+    },
+    {
+      "ItemNumber": "CRN-000067",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "135.54"
+    },
+    {
+      "ItemNumber": "CRN-000067",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "570.99"
+    },
+    {
+      "ItemNumber": "CRN-000067",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "404.14"
+    },
+    {
+      "ItemNumber": "CRN-000068",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "748.15"
+    },
+    {
+      "ItemNumber": "CRN-000068",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "908.53"
+    },
+    {
+      "ItemNumber": "CRN-000068",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "678.87"
+    },
+    {
+      "ItemNumber": "CRN-000069",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "754.54"
+    },
+    {
+      "ItemNumber": "CRN-000069",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "575.76"
+    },
+    {
+      "ItemNumber": "CRN-000070",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "11.72"
+    },
+    {
+      "ItemNumber": "CRN-000070",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "885.20"
+    },
+    {
+      "ItemNumber": "CRN-000070",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "940.57"
+    },
+    {
+      "ItemNumber": "CRN-000071",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "376.49"
+    },
+    {
+      "ItemNumber": "CRN-000071",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "141.10"
+    },
+    {
+      "ItemNumber": "CRN-000072",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "916.21"
+    },
+    {
+      "ItemNumber": "CRN-000072",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "114.89"
+    },
+    {
+      "ItemNumber": "CRN-000072",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "892.35"
+    },
+    {
+      "ItemNumber": "CRN-000073",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "193.12"
+    },
+    {
+      "ItemNumber": "CRN-000073",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "244.07"
+    },
+    {
+      "ItemNumber": "CRN-000073",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "470.16"
+    },
+    {
+      "ItemNumber": "CRN-000074",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "347.44"
+    },
+    {
+      "ItemNumber": "CRN-000075",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "728.99"
+    },
+    {
+      "ItemNumber": "CRN-000075",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "421.35"
+    },
+    {
+      "ItemNumber": "CRN-000076",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "823.97"
+    },
+    {
+      "ItemNumber": "CRN-000077",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "161.00"
+    },
+    {
+      "ItemNumber": "CRN-000077",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "543.23"
+    },
+    {
+      "ItemNumber": "CRN-000078",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "831.92"
+    },
+    {
+      "ItemNumber": "CRN-000078",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "914.23"
+    },
+    {
+      "ItemNumber": "CRN-000079",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "136.85"
+    },
+    {
+      "ItemNumber": "CRN-000080",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "277.20"
+    },
+    {
+      "ItemNumber": "CRN-000081",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "520.35"
+    },
+    {
+      "ItemNumber": "CRN-000082",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "130.34"
+    },
+    {
+      "ItemNumber": "CRN-000083",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "807.12"
+    },
+    {
+      "ItemNumber": "CRN-000083",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "657.70"
+    },
+    {
+      "ItemNumber": "CRN-000084",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "364.65"
+    },
+    {
+      "ItemNumber": "CRN-000084",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "521.45"
+    },
+    {
+      "ItemNumber": "CRN-000084",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "796.90"
+    },
+    {
+      "ItemNumber": "CRN-000085",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "819.42"
+    },
+    {
+      "ItemNumber": "CRN-000086",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "822.97"
+    },
+    {
+      "ItemNumber": "CRN-000086",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "925.10"
+    },
+    {
+      "ItemNumber": "CRN-000086",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "532.59"
+    },
+    {
+      "ItemNumber": "CRN-000087",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "774.17"
+    },
+    {
+      "ItemNumber": "CRN-000087",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "967.57"
+    },
+    {
+      "ItemNumber": "CRN-000087",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "267.34"
+    },
+    {
+      "ItemNumber": "CRN-000088",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "22.03"
+    },
+    {
+      "ItemNumber": "CRN-000088",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "684.80"
+    },
+    {
+      "ItemNumber": "CRN-000089",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "42.67"
+    },
+    {
+      "ItemNumber": "CRN-000090",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "581.63"
+    },
+    {
+      "ItemNumber": "CRN-000090",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "101.51"
+    },
+    {
+      "ItemNumber": "CRN-000090",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "604.90"
+    },
+    {
+      "ItemNumber": "CRN-000091",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "25.95"
+    },
+    {
+      "ItemNumber": "CRN-000092",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "650.50"
+    },
+    {
+      "ItemNumber": "CRN-000092",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "14.46"
+    },
+    {
+      "ItemNumber": "CRN-000092",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "316.93"
+    },
+    {
+      "ItemNumber": "CRN-000093",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "513.04"
+    },
+    {
+      "ItemNumber": "CRN-000093",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "112.78"
+    },
+    {
+      "ItemNumber": "CRN-000094",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "685.48"
+    },
+    {
+      "ItemNumber": "CRN-000095",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "49.84"
+    },
+    {
+      "ItemNumber": "CRN-000095",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "891.19"
+    },
+    {
+      "ItemNumber": "CRN-000095",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "84.05"
+    },
+    {
+      "ItemNumber": "CRN-000096",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "860.99"
+    },
+    {
+      "ItemNumber": "CRN-000097",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "727.88"
+    },
+    {
+      "ItemNumber": "CRN-000098",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "468.26"
+    },
+    {
+      "ItemNumber": "CRN-000098",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "918.11"
+    },
+    {
+      "ItemNumber": "CRN-000099",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "873.45"
+    },
+    {
+      "ItemNumber": "CRN-000099",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "557.76"
+    },
+    {
+      "ItemNumber": "CRN-000099",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "711.74"
+    },
+    {
+      "ItemNumber": "CRN-000100",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "947.95"
+    },
+    {
+      "ItemNumber": "CRN-000101",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "77.19"
+    },
+    {
+      "ItemNumber": "CRN-000101",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "26.10"
+    },
+    {
+      "ItemNumber": "CRN-000101",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "559.95"
+    },
+    {
+      "ItemNumber": "CRN-000102",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "33.61"
+    },
+    {
+      "ItemNumber": "CRN-000102",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "467.19"
+    },
+    {
+      "ItemNumber": "CRN-000103",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "163.77"
+    },
+    {
+      "ItemNumber": "CRN-000103",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "844.28"
+    },
+    {
+      "ItemNumber": "CRN-000104",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "988.97"
+    },
+    {
+      "ItemNumber": "CRN-000104",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "409.73"
+    },
+    {
+      "ItemNumber": "CRN-000105",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "57.63"
+    },
+    {
+      "ItemNumber": "CRN-000106",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "433.33"
+    },
+    {
+      "ItemNumber": "CRN-000106",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "471.97"
+    },
+    {
+      "ItemNumber": "CRN-000106",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "747.00"
+    },
+    {
+      "ItemNumber": "CRN-000107",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "649.81"
+    },
+    {
+      "ItemNumber": "CRN-000107",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "468.33"
+    },
+    {
+      "ItemNumber": "CRN-000108",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "556.46"
+    },
+    {
+      "ItemNumber": "CRN-000108",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "567.47"
+    },
+    {
+      "ItemNumber": "CRN-000108",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "627.71"
+    },
+    {
+      "ItemNumber": "CRN-000109",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "879.62"
+    },
+    {
+      "ItemNumber": "CRN-000110",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "648.02"
+    },
+    {
+      "ItemNumber": "CRN-000110",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "820.32"
+    },
+    {
+      "ItemNumber": "CRN-000110",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "533.45"
+    },
+    {
+      "ItemNumber": "CRN-000111",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "419.92"
+    },
+    {
+      "ItemNumber": "CRN-000112",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "988.13"
+    },
+    {
+      "ItemNumber": "CRN-000112",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "723.38"
+    },
+    {
+      "ItemNumber": "CRN-000113",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "866.46"
+    },
+    {
+      "ItemNumber": "CRN-000113",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "506.67"
+    },
+    {
+      "ItemNumber": "CRN-000114",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "827.48"
+    },
+    {
+      "ItemNumber": "CRN-000114",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "19.18"
+    },
+    {
+      "ItemNumber": "CRN-000115",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "249.32"
+    },
+    {
+      "ItemNumber": "CRN-000116",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "678.50"
+    },
+    {
+      "ItemNumber": "CRN-000116",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "785.07"
+    },
+    {
+      "ItemNumber": "CRN-000116",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "671.99"
+    },
+    {
+      "ItemNumber": "CRN-000117",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "354.38"
+    },
+    {
+      "ItemNumber": "CRN-000117",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "829.74"
+    },
+    {
+      "ItemNumber": "CRN-000118",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "410.41"
+    },
+    {
+      "ItemNumber": "CRN-000119",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "740.24"
+    },
+    {
+      "ItemNumber": "CRN-000119",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "657.45"
+    },
+    {
+      "ItemNumber": "CRN-000120",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "402.02"
+    },
+    {
+      "ItemNumber": "CRN-000121",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "977.52"
+    },
+    {
+      "ItemNumber": "CRN-000121",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "440.76"
+    },
+    {
+      "ItemNumber": "CRN-000121",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "335.27"
+    },
+    {
+      "ItemNumber": "CRN-000122",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "300.83"
+    },
+    {
+      "ItemNumber": "CRN-000123",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "119.84"
+    },
+    {
+      "ItemNumber": "CRN-000124",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "751.50"
+    },
+    {
+      "ItemNumber": "CRN-000124",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "578.28"
+    },
+    {
+      "ItemNumber": "CRN-000125",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "499.97"
+    },
+    {
+      "ItemNumber": "CRN-000125",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "392.34"
+    },
+    {
+      "ItemNumber": "CRN-000125",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "713.35"
+    },
+    {
+      "ItemNumber": "CRN-000126",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "987.79"
+    },
+    {
+      "ItemNumber": "CRN-000126",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "90.44"
+    },
+    {
+      "ItemNumber": "CRN-000126",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "486.59"
+    },
+    {
+      "ItemNumber": "CRN-000127",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "877.80"
+    },
+    {
+      "ItemNumber": "CRN-000127",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "630.41"
+    },
+    {
+      "ItemNumber": "CRN-000127",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "775.04"
+    },
+    {
+      "ItemNumber": "CRN-000128",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "201.88"
+    },
+    {
+      "ItemNumber": "CRN-000129",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "544.74"
+    },
+    {
+      "ItemNumber": "CRN-000130",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "80.21"
+    },
+    {
+      "ItemNumber": "CRN-000130",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "517.44"
+    },
+    {
+      "ItemNumber": "CRN-000131",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "599.57"
+    },
+    {
+      "ItemNumber": "CRN-000132",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "914.18"
+    },
+    {
+      "ItemNumber": "CRN-000132",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "760.76"
+    },
+    {
+      "ItemNumber": "CRN-000132",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "25.42"
+    },
+    {
+      "ItemNumber": "CRN-000133",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "240.59"
+    },
+    {
+      "ItemNumber": "CRN-000134",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "923.83"
+    },
+    {
+      "ItemNumber": "CRN-000134",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "835.78"
+    },
+    {
+      "ItemNumber": "CRN-000134",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "17.17"
+    },
+    {
+      "ItemNumber": "CRN-000135",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "687.03"
+    },
+    {
+      "ItemNumber": "CRN-000135",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "210.79"
+    },
+    {
+      "ItemNumber": "CRN-000136",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "561.25"
+    },
+    {
+      "ItemNumber": "CRN-000137",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "299.98"
+    },
+    {
+      "ItemNumber": "CRN-000137",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "825.02"
+    },
+    {
+      "ItemNumber": "CRN-000137",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "312.94"
+    },
+    {
+      "ItemNumber": "CRN-000138",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "110.01"
+    },
+    {
+      "ItemNumber": "CRN-000138",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "376.61"
+    },
+    {
+      "ItemNumber": "CRN-000139",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "912.71"
+    },
+    {
+      "ItemNumber": "CRN-000139",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "429.79"
+    },
+    {
+      "ItemNumber": "CRN-000140",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "53.25"
+    },
+    {
+      "ItemNumber": "CRN-000141",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "428.97"
+    },
+    {
+      "ItemNumber": "CRN-000142",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "13.28"
+    },
+    {
+      "ItemNumber": "CRN-000143",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "970.77"
+    },
+    {
+      "ItemNumber": "CRN-000143",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "748.89"
+    },
+    {
+      "ItemNumber": "CRN-000144",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "621.87"
+    },
+    {
+      "ItemNumber": "CRN-000144",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "523.18"
+    },
+    {
+      "ItemNumber": "CRN-000145",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "885.07"
+    },
+    {
+      "ItemNumber": "CRN-000146",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "912.14"
+    },
+    {
+      "ItemNumber": "CRN-000147",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "107.49"
+    },
+    {
+      "ItemNumber": "CRN-000147",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "688.66"
+    },
+    {
+      "ItemNumber": "CRN-000147",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "325.83"
+    },
+    {
+      "ItemNumber": "CRN-000148",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "36.68"
+    },
+    {
+      "ItemNumber": "CRN-000149",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "428.27"
+    },
+    {
+      "ItemNumber": "CRN-000149",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "941.61"
+    },
+    {
+      "ItemNumber": "CRN-000150",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "861.96"
+    },
+    {
+      "ItemNumber": "CRN-000150",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "491.41"
+    },
+    {
+      "ItemNumber": "CRN-000150",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "121.13"
+    },
+    {
+      "ItemNumber": "CRN-000151",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "461.58"
+    },
+    {
+      "ItemNumber": "CRN-000151",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "802.92"
+    },
+    {
+      "ItemNumber": "CRN-000152",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "991.74"
+    },
+    {
+      "ItemNumber": "CRN-000152",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "848.21"
+    },
+    {
+      "ItemNumber": "CRN-000153",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "502.99"
+    },
+    {
+      "ItemNumber": "CRN-000153",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "385.10"
+    },
+    {
+      "ItemNumber": "CRN-000153",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "258.20"
+    },
+    {
+      "ItemNumber": "CRN-000154",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "970.32"
+    },
+    {
+      "ItemNumber": "CRN-000154",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "957.75"
+    },
+    {
+      "ItemNumber": "CRN-000155",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "976.26"
+    },
+    {
+      "ItemNumber": "CRN-000155",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "215.25"
+    },
+    {
+      "ItemNumber": "CRN-000155",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "33.96"
+    },
+    {
+      "ItemNumber": "CRN-000156",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "726.72"
+    },
+    {
+      "ItemNumber": "CRN-000156",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "427.63"
+    },
+    {
+      "ItemNumber": "CRN-000157",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "627.91"
+    },
+    {
+      "ItemNumber": "CRN-000157",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "545.49"
+    },
+    {
+      "ItemNumber": "CRN-000158",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "715.93"
+    },
+    {
+      "ItemNumber": "CRN-000159",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "596.44"
+    },
+    {
+      "ItemNumber": "CRN-000160",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "930.47"
+    },
+    {
+      "ItemNumber": "CRN-000160",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "870.83"
+    },
+    {
+      "ItemNumber": "CRN-000160",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "370.03"
+    },
+    {
+      "ItemNumber": "CRN-000161",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "181.78"
+    },
+    {
+      "ItemNumber": "CRN-000161",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "432.92"
+    },
+    {
+      "ItemNumber": "CRN-000161",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "297.40"
+    },
+    {
+      "ItemNumber": "CRN-000162",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "950.65"
+    },
+    {
+      "ItemNumber": "CRN-000162",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "695.63"
+    },
+    {
+      "ItemNumber": "CRN-000163",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "374.01"
+    },
+    {
+      "ItemNumber": "CRN-000163",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "470.81"
+    },
+    {
+      "ItemNumber": "CRN-000163",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "838.19"
+    },
+    {
+      "ItemNumber": "CRN-000164",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "701.72"
+    },
+    {
+      "ItemNumber": "CRN-000165",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "741.35"
+    },
+    {
+      "ItemNumber": "CRN-000165",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "209.20"
+    },
+    {
+      "ItemNumber": "CRN-000166",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "32.15"
+    },
+    {
+      "ItemNumber": "CRN-000166",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "744.84"
+    },
+    {
+      "ItemNumber": "CRN-000166",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "396.82"
+    },
+    {
+      "ItemNumber": "CRN-000167",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "213.69"
+    },
+    {
+      "ItemNumber": "CRN-000168",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "520.24"
+    },
+    {
+      "ItemNumber": "CRN-000168",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "597.39"
+    },
+    {
+      "ItemNumber": "CRN-000168",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "655.64"
+    },
+    {
+      "ItemNumber": "CRN-000169",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "812.46"
+    },
+    {
+      "ItemNumber": "CRN-000170",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "119.26"
+    },
+    {
+      "ItemNumber": "CRN-000170",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "230.64"
+    },
+    {
+      "ItemNumber": "CRN-000171",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "339.31"
+    },
+    {
+      "ItemNumber": "CRN-000172",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "230.52"
+    },
+    {
+      "ItemNumber": "CRN-000173",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "405.90"
+    },
+    {
+      "ItemNumber": "CRN-000173",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "675.89"
+    },
+    {
+      "ItemNumber": "CRN-000174",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "485.32"
+    },
+    {
+      "ItemNumber": "CRN-000175",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "94.66"
+    },
+    {
+      "ItemNumber": "CRN-000176",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "390.87"
+    },
+    {
+      "ItemNumber": "CRN-000177",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "763.38"
+    },
+    {
+      "ItemNumber": "CRN-000177",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "21.42"
+    },
+    {
+      "ItemNumber": "CRN-000177",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "869.79"
+    },
+    {
+      "ItemNumber": "CRN-000178",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "270.88"
+    },
+    {
+      "ItemNumber": "CRN-000178",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "39.79"
+    },
+    {
+      "ItemNumber": "CRN-000179",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "444.99"
+    },
+    {
+      "ItemNumber": "CRN-000180",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "683.41"
+    },
+    {
+      "ItemNumber": "CRN-000180",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "345.94"
+    },
+    {
+      "ItemNumber": "CRN-000180",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "440.24"
+    },
+    {
+      "ItemNumber": "CRN-000181",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "104.59"
+    },
+    {
+      "ItemNumber": "CRN-000182",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "326.00"
+    },
+    {
+      "ItemNumber": "CRN-000182",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "437.56"
+    },
+    {
+      "ItemNumber": "CRN-000183",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "491.62"
+    },
+    {
+      "ItemNumber": "CRN-000183",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "951.87"
+    },
+    {
+      "ItemNumber": "CRN-000183",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "923.86"
+    },
+    {
+      "ItemNumber": "CRN-000184",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "591.18"
+    },
+    {
+      "ItemNumber": "CRN-000184",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "345.17"
+    },
+    {
+      "ItemNumber": "CRN-000184",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "561.93"
+    },
+    {
+      "ItemNumber": "CRN-000185",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "796.06"
+    },
+    {
+      "ItemNumber": "CRN-000186",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "608.61"
+    },
+    {
+      "ItemNumber": "CRN-000187",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "256.64"
+    },
+    {
+      "ItemNumber": "CRN-000187",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "529.99"
+    },
+    {
+      "ItemNumber": "CRN-000188",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "977.28"
+    },
+    {
+      "ItemNumber": "CRN-000188",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "872.89"
+    },
+    {
+      "ItemNumber": "CRN-000189",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "276.46"
+    },
+    {
+      "ItemNumber": "CRN-000189",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "229.44"
+    },
+    {
+      "ItemNumber": "CRN-000189",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "32.04"
+    },
+    {
+      "ItemNumber": "CRN-000190",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "152.38"
+    },
+    {
+      "ItemNumber": "CRN-000191",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "777.23"
+    },
+    {
+      "ItemNumber": "CRN-000191",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "20.08"
+    },
+    {
+      "ItemNumber": "CRN-000192",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "897.03"
+    },
+    {
+      "ItemNumber": "CRN-000192",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "185.13"
+    },
+    {
+      "ItemNumber": "CRN-000193",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "160.31"
+    },
+    {
+      "ItemNumber": "CRN-000193",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "494.71"
+    },
+    {
+      "ItemNumber": "CRN-000193",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "79.46"
+    },
+    {
+      "ItemNumber": "CRN-000194",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "497.77"
+    },
+    {
+      "ItemNumber": "CRN-000195",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "829.22"
+    },
+    {
+      "ItemNumber": "CRN-000195",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "359.60"
+    },
+    {
+      "ItemNumber": "CRN-000196",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "14.58"
+    },
+    {
+      "ItemNumber": "CRN-000196",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "358.28"
+    },
+    {
+      "ItemNumber": "CRN-000196",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "615.91"
+    },
+    {
+      "ItemNumber": "CRN-000197",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "434.96"
+    },
+    {
+      "ItemNumber": "CRN-000198",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "876.19"
+    },
+    {
+      "ItemNumber": "CRN-000199",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "413.16"
+    },
+    {
+      "ItemNumber": "CRN-000200",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "656.67"
+    },
+    {
+      "ItemNumber": "CRN-000200",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "369.47"
+    },
+    {
+      "ItemNumber": "CRN-000200",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "930.26"
+    },
+    {
+      "ItemNumber": "CRN-000201",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "396.44"
+    },
+    {
+      "ItemNumber": "CRN-000201",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "796.71"
+    },
+    {
+      "ItemNumber": "CRN-000201",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "93.07"
+    },
+    {
+      "ItemNumber": "CRN-000202",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "461.42"
+    },
+    {
+      "ItemNumber": "CRN-000202",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "475.07"
+    },
+    {
+      "ItemNumber": "CRN-000202",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "629.61"
+    },
+    {
+      "ItemNumber": "CRN-000203",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "943.86"
+    },
+    {
+      "ItemNumber": "CRN-000203",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "584.82"
+    },
+    {
+      "ItemNumber": "CRN-000204",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "169.52"
+    },
+    {
+      "ItemNumber": "CRN-000205",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "655.87"
+    },
+    {
+      "ItemNumber": "CRN-000205",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "977.57"
+    },
+    {
+      "ItemNumber": "CRN-000206",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "839.52"
+    },
+    {
+      "ItemNumber": "CRN-000206",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "539.14"
+    },
+    {
+      "ItemNumber": "CRN-000207",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "859.64"
+    },
+    {
+      "ItemNumber": "CRN-000207",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "959.89"
+    },
+    {
+      "ItemNumber": "CRN-000208",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "130.30"
+    },
+    {
+      "ItemNumber": "CRN-000208",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "0.94"
+    },
+    {
+      "ItemNumber": "CRN-000208",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "226.11"
+    },
+    {
+      "ItemNumber": "CRN-000209",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "823.19"
+    },
+    {
+      "ItemNumber": "CRN-000209",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "726.63"
+    },
+    {
+      "ItemNumber": "CRN-000210",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "103.68"
+    },
+    {
+      "ItemNumber": "CRN-000211",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "893.08"
+    },
+    {
+      "ItemNumber": "CRN-000211",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "779.08"
+    },
+    {
+      "ItemNumber": "CRN-000211",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "95.52"
+    },
+    {
+      "ItemNumber": "CRN-000212",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "454.90"
+    },
+    {
+      "ItemNumber": "CRN-000212",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "516.44"
+    },
+    {
+      "ItemNumber": "CRN-000212",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "215.01"
+    },
+    {
+      "ItemNumber": "CRN-000213",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "30.00"
+    },
+    {
+      "ItemNumber": "CRN-000213",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "61.45"
+    },
+    {
+      "ItemNumber": "CRN-000213",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "17.13"
+    },
+    {
+      "ItemNumber": "CRN-000214",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "921.69"
+    },
+    {
+      "ItemNumber": "CRN-000215",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "984.55"
+    },
+    {
+      "ItemNumber": "CRN-000215",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "116.70"
+    },
+    {
+      "ItemNumber": "CRN-000216",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "937.13"
+    },
+    {
+      "ItemNumber": "CRN-000216",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "679.60"
+    },
+    {
+      "ItemNumber": "CRN-000217",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "911.67"
+    },
+    {
+      "ItemNumber": "CRN-000218",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "762.50"
+    },
+    {
+      "ItemNumber": "CRN-000219",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "68.95"
+    },
+    {
+      "ItemNumber": "CRN-000219",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "445.89"
+    },
+    {
+      "ItemNumber": "CRN-000219",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "899.95"
+    },
+    {
+      "ItemNumber": "CRN-000220",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "781.38"
+    },
+    {
+      "ItemNumber": "CRN-000220",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "553.38"
+    },
+    {
+      "ItemNumber": "CRN-000221",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "22.46"
+    },
+    {
+      "ItemNumber": "CRN-000221",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "757.44"
+    },
+    {
+      "ItemNumber": "CRN-000222",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "214.73"
+    },
+    {
+      "ItemNumber": "CRN-000223",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "109.47"
+    },
+    {
+      "ItemNumber": "CRN-000224",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "813.45"
+    },
+    {
+      "ItemNumber": "CRN-000224",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "314.40"
+    },
+    {
+      "ItemNumber": "CRN-000224",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "147.10"
+    },
+    {
+      "ItemNumber": "CRN-000225",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "717.16"
+    },
+    {
+      "ItemNumber": "CRN-000226",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "377.56"
+    },
+    {
+      "ItemNumber": "CRN-000226",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "846.93"
+    },
+    {
+      "ItemNumber": "CRN-000227",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "679.12"
+    },
+    {
+      "ItemNumber": "CRN-000228",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "544.64"
+    },
+    {
+      "ItemNumber": "CRN-000228",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "324.47"
+    },
+    {
+      "ItemNumber": "CRN-000228",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "717.12"
+    },
+    {
+      "ItemNumber": "CRN-000229",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "823.22"
+    },
+    {
+      "ItemNumber": "CRN-000229",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "871.90"
+    },
+    {
+      "ItemNumber": "CRN-000230",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "124.51"
+    },
+    {
+      "ItemNumber": "CRN-000230",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "451.47"
+    },
+    {
+      "ItemNumber": "CRN-000230",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "361.87"
+    },
+    {
+      "ItemNumber": "CRN-000231",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "522.67"
+    },
+    {
+      "ItemNumber": "CRN-000231",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "361.83"
+    },
+    {
+      "ItemNumber": "CRN-000232",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "390.62"
+    },
+    {
+      "ItemNumber": "CRN-000232",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "126.98"
+    },
+    {
+      "ItemNumber": "CRN-000232",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "141.89"
+    },
+    {
+      "ItemNumber": "CRN-000233",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "462.87"
+    },
+    {
+      "ItemNumber": "CRN-000234",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "598.45"
+    },
+    {
+      "ItemNumber": "CRN-000235",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "595.53"
+    },
+    {
+      "ItemNumber": "CRN-000235",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "768.26"
+    },
+    {
+      "ItemNumber": "CRN-000236",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "710.47"
+    },
+    {
+      "ItemNumber": "CRN-000237",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "433.84"
+    },
+    {
+      "ItemNumber": "CRN-000237",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "713.40"
+    },
+    {
+      "ItemNumber": "CRN-000238",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "205.58"
+    },
+    {
+      "ItemNumber": "CRN-000238",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "683.57"
+    },
+    {
+      "ItemNumber": "CRN-000239",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "428.79"
+    },
+    {
+      "ItemNumber": "CRN-000239",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "453.03"
+    },
+    {
+      "ItemNumber": "CRN-000240",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "766.03"
+    },
+    {
+      "ItemNumber": "CRN-000240",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "170.23"
+    },
+    {
+      "ItemNumber": "CRN-000240",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "28.99"
+    },
+    {
+      "ItemNumber": "CRN-000241",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "861.29"
+    },
+    {
+      "ItemNumber": "CRN-000241",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "20.14"
+    },
+    {
+      "ItemNumber": "CRN-000241",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "502.82"
+    },
+    {
+      "ItemNumber": "CRN-000242",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "2.86"
+    },
+    {
+      "ItemNumber": "CRN-000243",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "27.35"
+    },
+    {
+      "ItemNumber": "CRN-000244",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "731.47"
+    },
+    {
+      "ItemNumber": "CRN-000245",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "0.68"
+    },
+    {
+      "ItemNumber": "CRN-000246",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "29.88"
+    },
+    {
+      "ItemNumber": "CRN-000246",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "365.91"
+    },
+    {
+      "ItemNumber": "CRN-000247",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "997.94"
+    },
+    {
+      "ItemNumber": "CRN-000247",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "102.47"
+    },
+    {
+      "ItemNumber": "CRN-000247",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "885.45"
+    },
+    {
+      "ItemNumber": "CRN-000248",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "576.84"
+    },
+    {
+      "ItemNumber": "CRN-000249",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "376.05"
+    },
+    {
+      "ItemNumber": "CRN-000249",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "871.01"
+    },
+    {
+      "ItemNumber": "CRN-000250",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "111.27"
+    },
+    {
+      "ItemNumber": "CRN-000251",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "454.08"
+    },
+    {
+      "ItemNumber": "CRN-000251",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "554.40"
+    },
+    {
+      "ItemNumber": "CRN-000252",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "653.40"
+    },
+    {
+      "ItemNumber": "CRN-000253",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "445.16"
+    },
+    {
+      "ItemNumber": "CRN-000253",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "600.90"
+    },
+    {
+      "ItemNumber": "CRN-000254",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "797.96"
+    },
+    {
+      "ItemNumber": "CRN-000255",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "962.10"
+    },
+    {
+      "ItemNumber": "CRN-000255",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "955.85"
+    },
+    {
+      "ItemNumber": "CRN-000255",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "353.44"
+    },
+    {
+      "ItemNumber": "CRN-000256",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "314.77"
+    },
+    {
+      "ItemNumber": "CRN-000256",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "309.74"
+    },
+    {
+      "ItemNumber": "CRN-000257",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "494.26"
+    },
+    {
+      "ItemNumber": "CRN-000257",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "641.71"
+    },
+    {
+      "ItemNumber": "CRN-000257",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "671.96"
+    },
+    {
+      "ItemNumber": "CRN-000258",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "65.55"
+    },
+    {
+      "ItemNumber": "CRN-000258",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "146.29"
+    },
+    {
+      "ItemNumber": "CRN-000259",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "870.21"
+    },
+    {
+      "ItemNumber": "CRN-000260",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "163.80"
+    },
+    {
+      "ItemNumber": "CRN-000260",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "967.83"
+    },
+    {
+      "ItemNumber": "CRN-000260",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "964.51"
+    },
+    {
+      "ItemNumber": "CRN-000261",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "332.51"
+    },
+    {
+      "ItemNumber": "CRN-000261",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "958.20"
+    },
+    {
+      "ItemNumber": "CRN-000262",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "485.45"
+    },
+    {
+      "ItemNumber": "CRN-000262",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "576.37"
+    },
+    {
+      "ItemNumber": "CRN-000263",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "454.20"
+    },
+    {
+      "ItemNumber": "CRN-000263",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "321.18"
+    },
+    {
+      "ItemNumber": "CRN-000264",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "735.32"
+    },
+    {
+      "ItemNumber": "CRN-000264",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "813.84"
+    },
+    {
+      "ItemNumber": "CRN-000264",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "689.40"
+    },
+    {
+      "ItemNumber": "CRN-000265",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "805.31"
+    },
+    {
+      "ItemNumber": "CRN-000265",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "340.22"
+    },
+    {
+      "ItemNumber": "CRN-000265",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "633.63"
+    },
+    {
+      "ItemNumber": "CRN-000266",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "659.26"
+    },
+    {
+      "ItemNumber": "CRN-000266",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "895.57"
+    },
+    {
+      "ItemNumber": "CRN-000267",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "33.37"
+    },
+    {
+      "ItemNumber": "CRN-000267",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "403.21"
+    },
+    {
+      "ItemNumber": "CRN-000267",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "432.47"
+    },
+    {
+      "ItemNumber": "CRN-000268",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "127.90"
+    },
+    {
+      "ItemNumber": "CRN-000269",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "649.28"
+    },
+    {
+      "ItemNumber": "CRN-000269",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "334.63"
+    },
+    {
+      "ItemNumber": "CRN-000269",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "976.85"
+    },
+    {
+      "ItemNumber": "CRN-000270",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "327.50"
+    },
+    {
+      "ItemNumber": "CRN-000271",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "649.84"
+    },
+    {
+      "ItemNumber": "CRN-000271",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "412.36"
+    },
+    {
+      "ItemNumber": "CRN-000271",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "963.13"
+    },
+    {
+      "ItemNumber": "CRN-000272",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "69.29"
+    },
+    {
+      "ItemNumber": "CRN-000272",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "105.63"
+    },
+    {
+      "ItemNumber": "CRN-000273",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "402.05"
+    },
+    {
+      "ItemNumber": "CRN-000273",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "466.28"
+    },
+    {
+      "ItemNumber": "CRN-000274",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "10.04"
+    },
+    {
+      "ItemNumber": "CRN-000275",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "115.47"
+    },
+    {
+      "ItemNumber": "CRN-000276",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "7.55"
+    },
+    {
+      "ItemNumber": "CRN-000277",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "61.65"
+    },
+    {
+      "ItemNumber": "CRN-000277",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "792.31"
+    },
+    {
+      "ItemNumber": "CRN-000278",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "909.44"
+    },
+    {
+      "ItemNumber": "CRN-000278",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "347.23"
+    },
+    {
+      "ItemNumber": "CRN-000278",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "191.29"
+    },
+    {
+      "ItemNumber": "CRN-000279",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "373.49"
+    },
+    {
+      "ItemNumber": "CRN-000279",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "475.44"
+    },
+    {
+      "ItemNumber": "CRN-000280",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "434.47"
+    },
+    {
+      "ItemNumber": "CRN-000281",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "892.40"
+    },
+    {
+      "ItemNumber": "CRN-000281",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "736.29"
+    },
+    {
+      "ItemNumber": "CRN-000281",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "260.84"
+    },
+    {
+      "ItemNumber": "CRN-000282",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "431.94"
+    },
+    {
+      "ItemNumber": "CRN-000282",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "66.79"
+    },
+    {
+      "ItemNumber": "CRN-000282",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "41.97"
+    },
+    {
+      "ItemNumber": "CRN-000283",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "426.42"
+    },
+    {
+      "ItemNumber": "CRN-000283",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "260.72"
+    },
+    {
+      "ItemNumber": "CRN-000283",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "120.86"
+    },
+    {
+      "ItemNumber": "CRN-000284",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "312.00"
+    },
+    {
+      "ItemNumber": "CRN-000285",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "632.61"
+    },
+    {
+      "ItemNumber": "CRN-000285",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "815.75"
+    },
+    {
+      "ItemNumber": "CRN-000286",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "202.70"
+    },
+    {
+      "ItemNumber": "CRN-000286",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "616.92"
+    },
+    {
+      "ItemNumber": "CRN-000287",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "446.53"
+    },
+    {
+      "ItemNumber": "CRN-000287",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "624.00"
+    },
+    {
+      "ItemNumber": "CRN-000287",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "767.61"
+    },
+    {
+      "ItemNumber": "CRN-000288",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "596.35"
+    },
+    {
+      "ItemNumber": "CRN-000288",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "646.71"
+    },
+    {
+      "ItemNumber": "CRN-000288",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "722.24"
+    },
+    {
+      "ItemNumber": "CRN-000289",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "543.38"
+    },
+    {
+      "ItemNumber": "CRN-000289",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "697.00"
+    },
+    {
+      "ItemNumber": "CRN-000289",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "417.42"
+    },
+    {
+      "ItemNumber": "CRN-000290",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "6.37"
+    },
+    {
+      "ItemNumber": "CRN-000290",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "949.40"
+    },
+    {
+      "ItemNumber": "CRN-000291",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "56.17"
+    },
+    {
+      "ItemNumber": "CRN-000291",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "918.64"
+    },
+    {
+      "ItemNumber": "CRN-000291",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "965.09"
+    },
+    {
+      "ItemNumber": "CRN-000292",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "331.41"
+    },
+    {
+      "ItemNumber": "CRN-000292",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "362.44"
+    },
+    {
+      "ItemNumber": "CRN-000293",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "948.22"
+    },
+    {
+      "ItemNumber": "CRN-000294",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "238.79"
+    },
+    {
+      "ItemNumber": "CRN-000294",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "321.56"
+    },
+    {
+      "ItemNumber": "CRN-000295",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "589.35"
+    },
+    {
+      "ItemNumber": "CRN-000295",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "509.10"
+    },
+    {
+      "ItemNumber": "CRN-000296",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "508.84"
+    },
+    {
+      "ItemNumber": "CRN-000296",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "776.37"
+    },
+    {
+      "ItemNumber": "CRN-000296",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "510.12"
+    },
+    {
+      "ItemNumber": "CRN-000297",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "160.16"
+    },
+    {
+      "ItemNumber": "CRN-000297",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "228.41"
+    },
+    {
+      "ItemNumber": "CRN-000298",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "71.83"
+    },
+    {
+      "ItemNumber": "CRN-000298",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "271.32"
+    },
+    {
+      "ItemNumber": "CRN-000298",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "108.72"
+    },
+    {
+      "ItemNumber": "CRN-000299",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "663.83"
+    },
+    {
+      "ItemNumber": "CRN-000299",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "356.38"
+    },
+    {
+      "ItemNumber": "CRN-000299",
+      "OrganizationCode": "CRN-PHX",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "521.59"
+    },
+    {
+      "ItemNumber": "CRN-000300",
+      "OrganizationCode": "CRN-ATL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "751.23"
+    },
+    {
+      "ItemNumber": "CRN-999990",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "BULK",
+      "PrimaryOnhandQuantity": "12.50"
+    },
+    {
+      "ItemNumber": "CRN-999991",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "PICKING",
+      "PrimaryOnhandQuantity": "4.00"
+    },
+    {
+      "ItemNumber": "CRN-999992",
+      "OrganizationCode": "CRN-DAL",
+      "SubinventoryCode": "STORES",
+      "PrimaryOnhandQuantity": "0.75"
+    }
+  ],
+  "count": 585,
+  "hasMore": false,
+  "limit": 585,
+  "offset": 0,
+  "links": []
+}
