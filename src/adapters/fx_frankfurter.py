@@ -7,7 +7,7 @@ from typing import TypedDict, cast
 
 import httpx
 from cachetools import TTLCache
-from pydantic import ValidationError
+from pydantic import TypeAdapter, ValidationError
 from tenacity import (
     retry,
     retry_if_exception_type,
@@ -16,11 +16,12 @@ from tenacity import (
 )
 
 from src.config import Settings, get_settings
-from src.domain.fx import FxRate, FxUnavailableError
+from src.domain.fx import CurrencyCode, FxRate, FxUnavailableError
 
 _CACHE_TTL_SECONDS = 60 * 60
 _MAX_CACHE_ENTRIES = 1024
 _REQUEST_TIMEOUT = httpx.Timeout(connect=2.0, read=5.0, write=5.0, pool=2.0)
+_CURRENCY_CODE_ADAPTER = TypeAdapter(CurrencyCode)
 
 
 class FrankfurterRatePayload(TypedDict):
@@ -55,12 +56,24 @@ class FrankfurterFxSource:
     async def get_rate(self, base: str, quote: str) -> FxRate:
         """Return a cached rate or fetch and cache it from Frankfurter."""
 
-        key = (base, quote)
+        try:
+            normalized_base = _CURRENCY_CODE_ADAPTER.validate_python(
+                base.strip().upper()
+            )
+            normalized_quote = _CURRENCY_CODE_ADAPTER.validate_python(
+                quote.strip().upper()
+            )
+        except ValidationError as exc:
+            raise FxUnavailableError(
+                f"Invalid currency code for rate {base!r}/{quote!r}"
+            ) from exc
+
+        key = (normalized_base, normalized_quote)
         if key in self._cache:
             return self._cache[key]
 
         try:
-            response = await self._request_rate(base, quote)
+            response = await self._request_rate(*key)
             rate_data = cast(
                 FrankfurterRatePayload,
                 json.loads(response.text, parse_float=Decimal),
@@ -74,7 +87,7 @@ class FrankfurterFxSource:
             )
         except _RetryableResponseError as exc:
             raise FxUnavailableError(
-                f"Frankfurter is unavailable for {base}/{quote}: {exc}"
+                f"Frankfurter is unavailable for {key[0]}/{key[1]}: {exc}"
             ) from exc
         except (httpx.HTTPError, httpx.InvalidURL) as exc:
             status = (
@@ -83,11 +96,11 @@ class FrankfurterFxSource:
                 else str(exc)
             )
             raise FxUnavailableError(
-                f"Frankfurter request failed for {base}/{quote}: {status}"
+                f"Frankfurter request failed for {key[0]}/{key[1]}: {status}"
             ) from exc
         except (KeyError, TypeError, ValueError, ValidationError) as exc:
             raise FxUnavailableError(
-                f"Frankfurter returned invalid rate data for {base}/{quote}"
+                f"Frankfurter returned invalid rate data for {key[0]}/{key[1]}"
             ) from exc
 
         self._cache[key] = rate

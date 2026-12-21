@@ -103,18 +103,32 @@ async def test_three_connection_errors_raise_fx_unavailable() -> None:
 @pytest.mark.asyncio
 @respx.mock
 async def test_rate_is_cached_within_ttl() -> None:
-    """A repeated currency pair uses the cached rate without HTTP."""
+    """Currency codes normalize to the same cache entry without HTTP."""
 
     route = respx.get(RATE_URL).mock(
         return_value=httpx.Response(200, text=RATE_RESPONSE)
     )
     source = FrankfurterFxSource()
 
-    first = await source.get_rate("CAD", "USD")
+    first = await source.get_rate(" cad ", " usd ")
     second = await source.get_rate("CAD", "USD")
 
     assert first is second
     assert route.call_count == 1
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("base", ["US", "USDX", "../x"])
+@respx.mock
+async def test_invalid_currency_code_is_rejected_without_request(base: str) -> None:
+    """Invalid currency codes fail validation before making an HTTP request."""
+
+    source = FrankfurterFxSource()
+
+    with pytest.raises(FxUnavailableError, match="Invalid currency code"):
+        await source.get_rate(base, "USD")
+
+    assert respx.calls.call_count == 0
 
 
 @pytest.mark.asyncio

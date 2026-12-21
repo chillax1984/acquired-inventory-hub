@@ -25,13 +25,19 @@
 - Use Fusion-style field names in adapters; map to clean snake_case domain models.
 - Structured JSON logging; include a request/correlation id. Never log secrets or full payloads.
 - API: versioned under `/v1`, paged list responses, RFC 7807 problem+json errors, OpenAPI kept accurate.
+- Validate before you build a URL or query
+- Normalize inputs according to their domain semantics before building cache keys so equivalent inputs share entries; preserve case when it is semantically significant.
 
 ## Tests
 - Write or update tests with every change. Unit tests for `domain/` (no network). Contract tests for adapters with recorded responses.
 - Target 80% coverage on `domain/` and `adapters/`.
+- Keep test module names unique across test directories to avoid pytest import collisions.
+- Tests that call external services must be opt-in, marked (for example, `live`), and skipped by default; routine tests must use mocks or fixtures.
+- When a change specifies a coverage threshold, verify both line and branch coverage with `make check`.
 
 ## Ways of working
 - Never commit to `main`. Branch names: `feat/`, `fix/`, `chore/`, `docs/` + short kebab-case.
 - Conventional Commits (`feat: add valuation endpoint`). One logical change per PR.
 - Significant decisions go in `docs/adr/NNNN-title.md`.
 - When unsure about a requirement, ask instead of guessing.
+- Check `git status` before editing and preserve pre-existing unrelated changes.
