@@ -10,6 +10,7 @@ from src.api.dependencies import (
     get_item_source,
     get_onhand_source,
 )
+from src.api.problems import problem_response
 from src.domain.fx import FxRateSource
 from src.domain.items import ItemSource
 from src.domain.onhand import OnhandSource
@@ -18,7 +19,14 @@ from src.domain.valuation import Valuation, value_inventory
 router = APIRouter()
 
 
-@router.get("/v1/valuation", response_model=Valuation)
+@router.get(
+    "/v1/valuation",
+    response_model=Valuation,
+    responses={
+        422: problem_response("Invalid valuation request or currency."),
+        503: problem_response("The FX rate source is unavailable."),
+    },
+)
 async def valuation(
     org: Annotated[str, Query()],
     currency: Annotated[str, Query()],
