@@ -6,6 +6,8 @@ SMOKE_NAME ?= $(IMAGE)-smoke
 HOST ?= 127.0.0.1
 PORT ?= 8000
 
+export CONTAINER IMAGE TAG PORT SMOKE_NAME
+
 .PHONY: check lint format typecheck test fix run image-build image-run image-shell image-smoke
 
 check: lint typecheck test   ## run everything CI runs
@@ -35,19 +37,7 @@ image-shell:                 ## open a shell inside the application container
 	$(CONTAINER) run --rm -it --entrypoint sh $(IMAGE):$(TAG)
 
 image-smoke: image-build     ## build and smoke-test the container
-	@set -eu; \
-	started=0; \
-	cleanup() { status=$$?; trap - 0; if [ "$$started" -eq 1 ]; then $(CONTAINER) rm -f $(SMOKE_NAME) >/dev/null 2>&1 || status=1; fi; exit "$$status"; }; \
-	trap cleanup 0; \
-	trap 'exit 1' HUP INT TERM; \
-	$(CONTAINER) run -d --init --name $(SMOKE_NAME) -p $(PORT):8000 $(IMAGE):$(TAG); \
-	started=1; \
-	curl --fail --silent --retry 15 --retry-delay 1 --retry-all-errors http://127.0.0.1:$(PORT)/v1/health; \
-	items_response=$$(curl --fail http://127.0.0.1:$(PORT)/v1/items?limit=1); \
-	printf '%s' "$$items_response" | grep -Fq '"items"'; \
-	$(CONTAINER) stop $(SMOKE_NAME); \
-	container_logs=$$($(CONTAINER) logs $(SMOKE_NAME) 2>&1); \
-	printf '%s\n' "$$container_logs" | grep -Fq 'Application shutdown complete'
+	./scripts/smoke_test.sh
 
 run:     ## start the API locally with auto-reload
 	@echo ""
