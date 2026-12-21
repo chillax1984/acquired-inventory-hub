@@ -11,7 +11,7 @@ import respx
 
 from src.adapters.fx_frankfurter import FrankfurterFxSource
 from src.config import Settings
-from src.domain.fx import FxUnavailableError
+from src.domain.fx import InvalidCurrencyError
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures"
 BASE_URL = "https://api.frankfurter.dev"
@@ -59,7 +59,7 @@ async def test_invalid_currency_fixture_fails_without_retry() -> None:
     )
     source = FrankfurterFxSource(Settings(fx_base_url=BASE_URL))
 
-    with pytest.raises(FxUnavailableError, match="HTTP 422"):
+    with pytest.raises(InvalidCurrencyError, match="rejected currency code"):
         await source.get_rate("XYZ", "USD")
 
     assert route.call_count == 1

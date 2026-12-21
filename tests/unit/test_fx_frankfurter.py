@@ -9,7 +9,7 @@ import respx
 
 from src.adapters.fx_frankfurter import FrankfurterFxSource
 from src.config import Settings
-from src.domain.fx import FxUnavailableError
+from src.domain.fx import FxUnavailableError, InvalidCurrencyError
 
 BASE_URL = "https://api.frankfurter.dev"
 RATE_URL = f"{BASE_URL}/v2/rate/CAD/USD"
@@ -70,6 +70,20 @@ async def test_three_server_errors_raise_fx_unavailable() -> None:
 
 @pytest.mark.asyncio
 @respx.mock
+async def test_non_422_client_error_maps_to_fx_unavailable() -> None:
+    """A non-currency client error is not retried and maps to unavailable."""
+
+    route = respx.get(RATE_URL).mock(return_value=httpx.Response(404))
+    source = FrankfurterFxSource()
+
+    with pytest.raises(FxUnavailableError, match="HTTP 404"):
+        await source.get_rate("CAD", "USD")
+
+    assert route.call_count == 1
+
+
+@pytest.mark.asyncio
+@respx.mock
 async def test_three_timeouts_raise_fx_unavailable() -> None:
     """Three consecutive timeouts are mapped to an unavailable error."""
 
@@ -118,6 +132,23 @@ async def test_rate_is_cached_within_ttl() -> None:
 
 
 @pytest.mark.asyncio
+@respx.mock
+async def test_uses_injected_shared_http_client() -> None:
+    """The adapter sends requests through its injected HTTP client."""
+
+    route = respx.get(RATE_URL).mock(
+        return_value=httpx.Response(200, text=RATE_RESPONSE)
+    )
+    async with httpx.AsyncClient() as client:
+        source = FrankfurterFxSource(client=client)
+
+        result = await source.get_rate("CAD", "USD")
+
+    assert result.rate == Decimal("0.69346")
+    assert route.call_count == 1
+
+
+@pytest.mark.asyncio
 @pytest.mark.parametrize("base", ["US", "USDX", "../x"])
 @respx.mock
 async def test_invalid_currency_code_is_rejected_without_request(base: str) -> None:
@@ -125,7 +156,7 @@ async def test_invalid_currency_code_is_rejected_without_request(base: str) -> N
 
     source = FrankfurterFxSource()
 
-    with pytest.raises(FxUnavailableError, match="Invalid currency code"):
+    with pytest.raises(InvalidCurrencyError, match="Invalid currency code"):
         await source.get_rate(base, "USD")
 
     assert respx.calls.call_count == 0
