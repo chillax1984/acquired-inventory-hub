@@ -12,6 +12,7 @@ class Settings(BaseSettings):
 
     app_version: str = "0.1.0"
     log_level: str = "INFO"
+    fx_base_url: str = "https://api.frankfurter.dev"
 
 
 @lru_cache
