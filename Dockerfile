@@ -4,6 +4,9 @@ FROM python:3.12-slim AS builder
 
 COPY --from=uv /uv /uvx /bin/
 
+ENV UV_COMPILE_BYTECODE=1 \
+    UV_LINK_MODE=copy
+
 WORKDIR /app
 
 COPY pyproject.toml uv.lock ./
@@ -18,9 +21,9 @@ WORKDIR /app
 
 RUN useradd --uid 10001 --create-home --shell /usr/sbin/nologin app
 
-COPY --from=builder --chown=app:app /app/.venv .venv
-COPY --from=builder --chown=app:app /app/src ./src
-COPY --from=builder --chown=app:app /app/data ./data
+COPY --from=builder /app/.venv .venv
+COPY --from=builder /app/src ./src
+COPY --from=builder /app/data ./data
 
 ENV PATH="/app/.venv/bin:${PATH}" \
     PYTHONUNBUFFERED=1 \
