@@ -12,6 +12,21 @@ uses only fictional source data.
 - Python 3.12
 - uv
 
+## Run in a container
+
+With Podman installed (or Docker via `make CONTAINER=docker`), build and run the
+image and open an interactive container shell with:
+
+```bash
+make image-build
+make image-run
+make image-shell
+```
+
+`image-run` prints the API docs URL before starting the container. Override
+`CONTAINER`, `IMAGE`, `TAG`, `PORT`, or `PLATFORM` as needed, for example
+`make CONTAINER=docker image-build` or `make PLATFORM=linux/amd64 image-build`.
+
 ## Commands
 
 ```bash

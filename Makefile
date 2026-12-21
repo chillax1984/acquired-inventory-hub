@@ -1,4 +1,11 @@
-.PHONY: check lint format typecheck test fix run
+CONTAINER ?= podman
+IMAGE ?= acquired-inventory-hub
+TAG ?= local
+PLATFORM ?=
+HOST ?= 127.0.0.1
+PORT ?= 8000
+
+.PHONY: check lint format typecheck test fix run image-build image-run image-shell
 
 check: lint typecheck test   ## run everything CI runs
 
@@ -16,8 +23,15 @@ fix:                         ## auto-fix lint + formatting
 	uv run ruff check . --fix
 	uv run ruff format .
 
-HOST ?= 127.0.0.1
-PORT ?= 8000
+image-build:                 ## build the application container image
+	$(CONTAINER) build $(if $(strip $(PLATFORM)),--platform $(PLATFORM),) -t $(IMAGE):$(TAG) .
+
+image-run: image-build       ## build and run the container, printing its API docs URL
+	@echo "API docs: http://localhost:$(PORT)/docs"
+	$(CONTAINER) run --rm -p $(PORT):8000 $(IMAGE):$(TAG)
+
+image-shell:                 ## open a shell inside the application container
+	$(CONTAINER) run --rm -it --entrypoint sh $(IMAGE):$(TAG)
 
 run:     ## start the API locally with auto-reload
 	@echo ""
