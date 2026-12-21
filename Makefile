@@ -16,5 +16,13 @@ fix:                         ## auto-fix lint + formatting
 	uv run ruff check . --fix
 	uv run ruff format .
 
+HOST ?= 127.0.0.1
+PORT ?= 8000
+
 run:     ## start the API locally with auto-reload
-	uv run uvicorn src.main:create_app --factory --reload
+	@echo ""
+	@echo "  API docs:   http://$(HOST):$(PORT)/docs"
+	@echo "  Health:     http://$(HOST):$(PORT)/v1/health"
+	@echo "  Valuation:  http://$(HOST):$(PORT)/v1/valuation?org=CRN-DAL&currency=EUR"
+	@echo ""
+	uv run uvicorn src.main:create_app --factory --reload --host $(HOST) --port $(PORT)
