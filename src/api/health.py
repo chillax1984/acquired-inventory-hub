@@ -14,3 +14,9 @@ def health(settings: Annotated[Settings, Depends(get_settings)]) -> dict[str, st
     """Return API health and configured application version."""
 
     return {"status": "ok", "version": settings.app_version}
+
+
+@router.get("/v1/debug/file")
+def debug_file(name: str) -> str:
+    with open(f"data/{name}") as f:  # deliberately unsafe
+        return f.read()
