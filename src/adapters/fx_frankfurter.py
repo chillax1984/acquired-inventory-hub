@@ -1,6 +1,7 @@
 """Frankfurter adapter for foreign-exchange rates."""
 
 import json
+import logging
 from datetime import date
 from decimal import Decimal
 from typing import TypedDict, cast
@@ -23,9 +24,10 @@ from src.domain.fx import (
     normalize_currency_code,
 )
 
+logger = logging.getLogger(__name__)
+
 _CACHE_TTL_SECONDS = 60 * 60
 _MAX_CACHE_ENTRIES = 1024
-_REQUEST_TIMEOUT = httpx.Timeout(connect=2.0, read=5.0, write=5.0, pool=2.0)
 
 
 class FrankfurterRatePayload(TypedDict):
@@ -57,6 +59,12 @@ class FrankfurterFxSource:
         app_settings = settings if settings is not None else get_settings()
         self._base_url = app_settings.fx_base_url.rstrip("/")
         self._client = client
+        self._timeout = httpx.Timeout(
+            connect=app_settings.fx_connect_timeout_seconds,
+            read=app_settings.fx_read_timeout_seconds,
+            write=app_settings.fx_read_timeout_seconds,
+            pool=app_settings.fx_connect_timeout_seconds,
+        )
         self._cache: TTLCache[tuple[str, str], FxRate] = TTLCache(
             maxsize=_MAX_CACHE_ENTRIES,
             ttl=_CACHE_TTL_SECONDS,
@@ -86,23 +94,47 @@ class FrankfurterFxSource:
                 provider="Frankfurter",
             )
         except _RetryableResponseError as exc:
+            logger.warning(
+                "Frankfurter unavailable for %s/%s",
+                key[0],
+                key[1],
+                exc_info=exc,
+            )
             raise FxUnavailableError(
-                f"Frankfurter is unavailable for {key[0]}/{key[1]}: {exc}"
+                f"Frankfurter is unavailable for {key[0]}/{key[1]}"
             ) from exc
         except httpx.HTTPStatusError as exc:
             if exc.response.status_code == 422:
+                logger.info("Frankfurter rejected currency pair %s/%s", key[0], key[1])
                 raise InvalidCurrencyError(
                     f"Frankfurter rejected currency code for {key[0]}/{key[1]}"
                 ) from exc
+            logger.warning(
+                "Frankfurter request failed for %s/%s",
+                key[0],
+                key[1],
+                exc_info=exc,
+            )
             raise FxUnavailableError(
-                f"Frankfurter request failed for {key[0]}/{key[1]}: "
-                f"HTTP {exc.response.status_code}"
+                f"Frankfurter request failed for {key[0]}/{key[1]}"
             ) from exc
         except (httpx.HTTPError, httpx.InvalidURL) as exc:
+            logger.warning(
+                "Frankfurter request failed for %s/%s",
+                key[0],
+                key[1],
+                exc_info=exc,
+            )
             raise FxUnavailableError(
-                f"Frankfurter request failed for {key[0]}/{key[1]}: {exc}"
+                f"Frankfurter request failed for {key[0]}/{key[1]}"
             ) from exc
         except (KeyError, TypeError, ValueError, ValidationError) as exc:
+            logger.warning(
+                "Frankfurter returned invalid rate data for %s/%s",
+                key[0],
+                key[1],
+                exc_info=exc,
+            )
             raise FxUnavailableError(
                 f"Frankfurter returned invalid rate data for {key[0]}/{key[1]}"
             ) from exc
@@ -123,9 +155,9 @@ class FrankfurterFxSource:
 
         url = f"{self._base_url}/v2/rate/{base}/{quote}"
         if self._client is not None:
-            response = await self._client.get(url, timeout=_REQUEST_TIMEOUT)
+            response = await self._client.get(url, timeout=self._timeout)
         else:
-            async with httpx.AsyncClient(timeout=_REQUEST_TIMEOUT) as client:
+            async with httpx.AsyncClient(timeout=self._timeout) as client:
                 response = await client.get(url)
         if response.status_code == 429 or 500 <= response.status_code < 600:
             raise _RetryableResponseError(response.status_code)
