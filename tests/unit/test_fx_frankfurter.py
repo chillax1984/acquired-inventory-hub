@@ -115,7 +115,10 @@ async def test_connect_timeout_includes_type_and_logs_exception(
     source = FrankfurterFxSource()
     caplog.set_level(logging.WARNING, logger="src.adapters.fx_frankfurter")
 
-    with pytest.raises(FxUnavailableError, match="ConnectTimeout") as exc_info:
+    with pytest.raises(
+        FxUnavailableError,
+        match="Frankfurter request failed for CAD/USD",
+    ) as exc_info:
         await source.get_rate("CAD", "USD")
 
     assert route.call_count == 3
@@ -123,7 +126,8 @@ async def test_connect_timeout_includes_type_and_logs_exception(
     assert "CAD/USD" in warning.getMessage()
     assert warning.exc_info is not None
     assert warning.exc_info[0] is httpx.ConnectTimeout
-    assert "ConnectTimeout" in str(exc_info.value)
+    assert "ConnectTimeout" in caplog.text
+    assert "ConnectTimeout" not in str(exc_info.value)
 
 
 @pytest.mark.asyncio
@@ -136,10 +140,14 @@ async def test_three_connection_errors_raise_fx_unavailable() -> None:
     )
     source = FrankfurterFxSource()
 
-    with pytest.raises(FxUnavailableError, match="Frankfurter connection failed"):
+    with pytest.raises(
+        FxUnavailableError,
+        match="Frankfurter request failed for CAD/USD",
+    ) as exc_info:
         await source.get_rate("CAD", "USD")
 
     assert route.call_count == 3
+    assert "Frankfurter connection failed" not in str(exc_info.value)
 
 
 @pytest.mark.asyncio

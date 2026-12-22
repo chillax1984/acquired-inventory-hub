@@ -22,7 +22,6 @@
 ## Coding rules
 - Type hints everywhere. Small functions. Docstrings on public functions.
 - Every outbound HTTP call: explicit timeout, retry with backoff on 5xx/timeouts only, structured error.
-- Never swallow exception details: include the exception type in error details and log with `exc_info` at adapter boundaries.
 - Never expose exception details in API responses; log them with `exc_info` at the adapter boundary.
 - Use Fusion-style field names in adapters; map to clean snake_case domain models.
 - Structured JSON logging; include a request/correlation id. Never log secrets or full payloads.

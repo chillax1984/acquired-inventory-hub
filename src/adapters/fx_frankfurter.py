@@ -141,8 +141,7 @@ class FrankfurterFxSource:
                 exc_info=exc,
             )
             raise FxUnavailableError(
-                f"Frankfurter request failed for {base}/{quote}: "
-                f"{type(exc).__name__}: {exc!r}"
+                f"Frankfurter request failed for {key[0]}/{key[1]}"
             ) from exc
         except (KeyError, TypeError, ValueError, ValidationError) as exc:
             logger.warning(
