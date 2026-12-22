@@ -2,10 +2,13 @@ CONTAINER ?= podman
 IMAGE ?= acquired-inventory-hub
 TAG ?= local
 PLATFORM ?=
+SMOKE_NAME ?= $(IMAGE)-smoke
 HOST ?= 127.0.0.1
 PORT ?= 8000
 
-.PHONY: check lint format typecheck test fix run image-build image-run image-shell
+export CONTAINER IMAGE TAG PORT SMOKE_NAME
+
+.PHONY: check lint format typecheck test fix run image-build image-run image-shell image-smoke
 
 check: lint typecheck test   ## run everything CI runs
 
@@ -32,6 +35,9 @@ image-run: image-build       ## build and run the container, printing its API do
 
 image-shell:                 ## open a shell inside the application container
 	$(CONTAINER) run --rm -it --entrypoint sh $(IMAGE):$(TAG)
+
+image-smoke: image-build     ## build and smoke-test the container
+	./scripts/smoke_test.sh
 
 run:     ## start the API locally with auto-reload
 	@echo ""
