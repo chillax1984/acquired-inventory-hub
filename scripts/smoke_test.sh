@@ -17,7 +17,8 @@ cleanup() {
     trap - 0
     if [ "$started" -eq 1 ]; then
         if [ "$status" -ne 0 ]; then
-            "$CONTAINER" logs "$SMOKE_NAME" || true
+            log "FAILED (exit $status) - container logs:"
+            "$CONTAINER" logs "$SMOKE_NAME" >&2 || true
         fi
         "$CONTAINER" rm -f "$SMOKE_NAME" >/dev/null 2>&1 || status=1
     fi
@@ -45,9 +46,11 @@ printf '%s\n' "$items_response" | tail -n 1 >&2
 printf '%s' "$items_response" | grep -Fq '"items"'
 log "/v1/items response contains \"items\""
 
-log "Shutdown was graceful"
-log "Smoke test passed"
+log "Stopping container (SIGTERM)"
 
 "$CONTAINER" stop "$SMOKE_NAME"
 container_logs=$("$CONTAINER" logs "$SMOKE_NAME" 2>&1)
 printf '%s\n' "$container_logs" | grep -Fq 'Application shutdown complete'
+
+log "Shutdown was graceful"
+log "Smoke test passed"
