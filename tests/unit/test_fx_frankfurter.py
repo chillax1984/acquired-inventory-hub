@@ -82,10 +82,14 @@ async def test_non_422_client_error_maps_to_fx_unavailable() -> None:
     route = respx.get(RATE_URL).mock(return_value=httpx.Response(404))
     source = FrankfurterFxSource()
 
-    with pytest.raises(FxUnavailableError, match="HTTP 404"):
+    with pytest.raises(
+        FxUnavailableError,
+        match="Frankfurter request failed for CAD/USD",
+    ) as exc_info:
         await source.get_rate("CAD", "USD")
 
     assert route.call_count == 1
+    assert "HTTP 404" not in str(exc_info.value)
 
 
 @pytest.mark.asyncio
@@ -106,10 +110,10 @@ async def test_three_timeouts_raise_fx_unavailable() -> None:
 
 @pytest.mark.asyncio
 @respx.mock
-async def test_connect_timeout_includes_type_and_logs_exception(
+async def test_connect_timeout_logs_cause_without_leaking(
     caplog: pytest.LogCaptureFixture,
 ) -> None:
-    """A connect timeout detail names the error and logs exception info."""
+    """A connect timeout is sanitized for callers and logged with its cause."""
 
     route = respx.get(RATE_URL).mock(side_effect=httpx.ConnectTimeout(""))
     source = FrankfurterFxSource()

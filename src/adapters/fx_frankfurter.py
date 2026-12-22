@@ -116,8 +116,7 @@ class FrankfurterFxSource:
                 exc_info=exc,
             )
             raise FxUnavailableError(
-                f"Frankfurter request failed for {key[0]}/{key[1]}: "
-                f"HTTP {exc.response.status_code}"
+                f"Frankfurter request failed for {key[0]}/{key[1]}"
             ) from exc
         except (httpx.HTTPError, httpx.InvalidURL) as exc:
             logger.warning(
