@@ -8,7 +8,7 @@ PORT ?= 8000
 
 export CONTAINER IMAGE TAG PORT SMOKE_NAME
 
-.PHONY: check lint format typecheck test fix run image-build image-run image-shell image-smoke
+.PHONY: check lint format typecheck test fix run image-build image-run image-shell image-smoke image-push
 
 check: lint typecheck test   ## run everything CI runs
 
@@ -38,6 +38,9 @@ image-shell:                 ## open a shell inside the application container
 
 image-smoke: image-build     ## build and smoke-test the container
 	./scripts/smoke_test.sh
+
+image-push:     ## Push image to registry
+	$(CONTAINER) push $(IMAGE):$(TAG)
 
 run:     ## start the API locally with auto-reload
 	@echo ""

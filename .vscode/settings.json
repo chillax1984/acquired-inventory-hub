@@ -10,5 +10,6 @@
   ],
   "github.copilot.chat.pullRequestDescriptionGeneration.instructions": [
     { "text": "Title must be a Conventional Commit (type: summary). Body: What, Why, How tested." }
-  ]
+  ],
+  "files.autoSave": "onFocusChange"
 }
