@@ -2,6 +2,7 @@
 
 from functools import lru_cache
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -13,6 +14,8 @@ class Settings(BaseSettings):
     app_version: str = "0.1.0"
     log_level: str = "INFO"
     fx_base_url: str = "https://api.frankfurter.dev"
+    fx_connect_timeout_seconds: float = Field(default=2.0, gt=0)
+    fx_read_timeout_seconds: float = Field(default=5.0, gt=0)
 
 
 @lru_cache

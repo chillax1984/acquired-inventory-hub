@@ -39,10 +39,10 @@ image-shell:                 ## open a shell inside the application container
 image-smoke: image-build     ## build and smoke-test the container
 	./scripts/smoke_test.sh
 
-image-push:     ## Push image to registry
+image-push:     			 ## Push image to registry
 	$(CONTAINER) push $(IMAGE):$(TAG)
 
-run:     ## start the API locally with auto-reload
+run:     					 ## start the API locally with auto-reload
 	@echo ""
 	@echo "  API docs:   http://$(HOST):$(PORT)/docs"
 	@echo "  Health:     http://$(HOST):$(PORT)/v1/health"

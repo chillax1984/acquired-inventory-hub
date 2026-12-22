@@ -1,11 +1,13 @@
 """Unit tests for transient failure handling and FX caching."""
 
+import logging
 import os
 from decimal import Decimal
 
 import httpx
 import pytest
 import respx
+from pydantic import ValidationError
 
 from src.adapters.fx_frankfurter import FrankfurterFxSource
 from src.config import Settings
@@ -100,6 +102,28 @@ async def test_three_timeouts_raise_fx_unavailable() -> None:
 
 @pytest.mark.asyncio
 @respx.mock
+async def test_connect_timeout_includes_type_and_logs_exception(
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    """A connect timeout detail names the error and logs exception info."""
+
+    route = respx.get(RATE_URL).mock(side_effect=httpx.ConnectTimeout(""))
+    source = FrankfurterFxSource()
+    caplog.set_level(logging.WARNING, logger="src.adapters.fx_frankfurter")
+
+    with pytest.raises(FxUnavailableError, match="ConnectTimeout") as exc_info:
+        await source.get_rate("CAD", "USD")
+
+    assert route.call_count == 3
+    warning = caplog.records[-1]
+    assert "CAD/USD" in warning.getMessage()
+    assert warning.exc_info is not None
+    assert warning.exc_info[0] is httpx.ConnectTimeout
+    assert "ConnectTimeout" in str(exc_info.value)
+
+
+@pytest.mark.asyncio
+@respx.mock
 async def test_three_connection_errors_raise_fx_unavailable() -> None:
     """Three consecutive connection errors are mapped to an unavailable error."""
 
@@ -164,6 +188,31 @@ async def test_invalid_currency_code_is_rejected_without_request(base: str) -> N
 
 @pytest.mark.asyncio
 @respx.mock
+async def test_custom_timeout_settings_are_applied_to_request() -> None:
+    """Configured connect and read timeouts reach the HTTP request."""
+
+    route = respx.get(RATE_URL).mock(
+        return_value=httpx.Response(200, text=RATE_RESPONSE)
+    )
+    source = FrankfurterFxSource(
+        Settings(
+            fx_connect_timeout_seconds=1.25,
+            fx_read_timeout_seconds=3.5,
+        )
+    )
+
+    await source.get_rate("CAD", "USD")
+
+    assert route.calls[0].request.extensions["timeout"] == {
+        "connect": 1.25,
+        "read": 3.5,
+        "write": 3.5,
+        "pool": 1.25,
+    }
+
+
+@pytest.mark.asyncio
+@respx.mock
 async def test_malformed_rate_response_raises_fx_unavailable() -> None:
     """An invalid JSON response is mapped to an unavailable error."""
 
@@ -180,6 +229,17 @@ def test_fx_base_url_comes_from_environment(monkeypatch: pytest.MonkeyPatch) -> 
     monkeypatch.setenv("FX_BASE_URL", "https://fx.example")
 
     assert Settings().fx_base_url == "https://fx.example"
+
+
+@pytest.mark.parametrize(
+    "field",
+    ["fx_connect_timeout_seconds", "fx_read_timeout_seconds"],
+)
+def test_fx_timeouts_must_be_positive(field: str) -> None:
+    """Both configured FX timeouts reject non-positive values."""
+
+    with pytest.raises(ValidationError):
+        Settings(**{field: 0})
 
 
 @pytest.mark.asyncio
