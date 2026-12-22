@@ -17,6 +17,8 @@ COPY data/ ./data/
 
 FROM python:3.12-slim AS runtime
 
+LABEL org.opencontainers.image.source="https://github.com/chillax1984/acquired-inventory-hub"
+
 WORKDIR /app
 
 RUN useradd --uid 10001 --create-home --shell /usr/sbin/nologin app
