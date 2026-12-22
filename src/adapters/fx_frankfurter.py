@@ -73,17 +73,8 @@ class FrankfurterFxSource:
     async def get_rate(self, base: str, quote: str) -> FxRate:
         """Return a cached rate or fetch and cache it from Frankfurter."""
 
-        try:
-            normalized_base = normalize_currency_code(base)
-            normalized_quote = normalize_currency_code(quote)
-        except InvalidCurrencyError as exc:
-            logger.warning(
-                "Invalid FX currency pair %r/%r",
-                base,
-                quote,
-                exc_info=exc,
-            )
-            raise
+        normalized_base = normalize_currency_code(base)
+        normalized_quote = normalize_currency_code(quote)
 
         key = (normalized_base, normalized_quote)
         if key in self._cache:
@@ -114,12 +105,7 @@ class FrankfurterFxSource:
             ) from exc
         except httpx.HTTPStatusError as exc:
             if exc.response.status_code == 422:
-                logger.warning(
-                    "Frankfurter rejected currency pair %s/%s",
-                    key[0],
-                    key[1],
-                    exc_info=exc,
-                )
+                logger.info("Frankfurter rejected currency pair %s/%s", key[0], key[1])
                 raise InvalidCurrencyError(
                     f"Frankfurter rejected currency code for {key[0]}/{key[1]}"
                 ) from exc
