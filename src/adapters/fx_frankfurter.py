@@ -110,7 +110,7 @@ class FrankfurterFxSource:
                 exc_info=exc,
             )
             raise FxUnavailableError(
-                f"Frankfurter is unavailable for {key[0]}/{key[1]}: {exc}"
+                f"Frankfurter is unavailable for {key[0]}/{key[1]}"
             ) from exc
         except httpx.HTTPStatusError as exc:
             if exc.response.status_code == 422:

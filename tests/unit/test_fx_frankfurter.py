@@ -58,15 +58,19 @@ async def test_retries_rate_limit_then_succeeds() -> None:
 
 @pytest.mark.asyncio
 @respx.mock
-async def test_three_server_errors_raise_fx_unavailable() -> None:
-    """Three consecutive server errors are mapped to an unavailable error."""
+async def test_three_server_errors_raise_fx_unavailable(
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    """Three server errors give a generic error; the cause is only in the logs."""
 
     route = respx.get(RATE_URL).mock(return_value=httpx.Response(503))
     source = FrankfurterFxSource()
 
-    with pytest.raises(FxUnavailableError, match="HTTP 503"):
+    with pytest.raises(FxUnavailableError, match="unavailable for CAD/USD") as exc_info:
         await source.get_rate("CAD", "USD")
 
+    assert "HTTP 503" not in str(exc_info.value)  # not leaked to callers
+    assert "HTTP 503" in caplog.text  # but visible to operators
     assert route.call_count == 3
 
 
